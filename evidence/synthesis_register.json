@@ -20,22 +20,23 @@
         "randomised_controlled_trial"
       ],
       "protocol_status": "question_framework_defined",
-      "candidate_cards": 46,
-      "result_bearing_candidate_cards": 40,
+      "candidate_cards": 68,
+      "result_bearing_candidate_cards": 62,
       "excluded_non_result_cards": 6,
       "excluded_non_result_design_counts": {
         "study_protocol": 6
       },
       "design_counts": {
-        "cross_sectional": 1,
+        "cross_sectional": 2,
         "non_randomised_intervention": 2,
-        "randomised_controlled_trial": 21,
+        "qualitative_study": 1,
+        "randomised_controlled_trial": 22,
         "study_protocol": 6,
-        "systematic_review_or_meta_analysis": 5,
-        "unknown": 11
+        "systematic_review_or_meta_analysis": 8,
+        "unknown": 27
       },
       "integrity_status_counts": {
-        "unknown": 46
+        "unknown": 68
       },
       "effect_estimate_ready_cards": 0,
       "synthesis_status": "awaiting_structured_outcome_extraction_and_review",
@@ -59,24 +60,27 @@
       ],
       "preferred_designs": [],
       "protocol_status": "question_framework_defined",
-      "candidate_cards": 52,
-      "result_bearing_candidate_cards": 50,
-      "excluded_non_result_cards": 2,
+      "candidate_cards": 93,
+      "result_bearing_candidate_cards": 88,
+      "excluded_non_result_cards": 5,
       "excluded_non_result_design_counts": {
+        "post_publication_notice": 3,
         "study_protocol": 2
       },
       "design_counts": {
-        "animal_study": 3,
-        "case_report": 1,
-        "commentary_or_editorial": 3,
+        "animal_study": 5,
+        "case_report": 5,
+        "commentary_or_editorial": 8,
+        "cross_sectional": 2,
         "non_randomised_intervention": 2,
+        "post_publication_notice": 3,
         "qualitative_study": 1,
-        "randomised_controlled_trial": 10,
+        "randomised_controlled_trial": 12,
         "study_protocol": 2,
-        "unknown": 30
+        "unknown": 53
       },
       "integrity_status_counts": {
-        "unknown": 52
+        "unknown": 93
       },
       "effect_estimate_ready_cards": 0,
       "synthesis_status": "awaiting_structured_outcome_extraction_and_review",
@@ -100,22 +104,26 @@
       ],
       "preferred_designs": [],
       "protocol_status": "question_framework_defined",
-      "candidate_cards": 25,
-      "result_bearing_candidate_cards": 24,
+      "candidate_cards": 48,
+      "result_bearing_candidate_cards": 47,
       "excluded_non_result_cards": 1,
       "excluded_non_result_design_counts": {
         "study_protocol": 1
       },
       "design_counts": {
+        "case_control": 1,
+        "case_report": 2,
+        "commentary_or_editorial": 1,
         "cross_sectional": 1,
         "non_randomised_intervention": 1,
         "randomised_controlled_trial": 5,
         "retrospective_cohort": 1,
         "study_protocol": 1,
-        "unknown": 16
+        "systematic_review_or_meta_analysis": 2,
+        "unknown": 33
       },
       "integrity_status_counts": {
-        "unknown": 25
+        "unknown": 48
       },
       "effect_estimate_ready_cards": 0,
       "synthesis_status": "awaiting_structured_outcome_extraction_and_review",
@@ -140,27 +148,27 @@
       ],
       "preferred_designs": [],
       "protocol_status": "question_framework_defined",
-      "candidate_cards": 79,
-      "result_bearing_candidate_cards": 70,
-      "excluded_non_result_cards": 9,
+      "candidate_cards": 177,
+      "result_bearing_candidate_cards": 167,
+      "excluded_non_result_cards": 10,
       "excluded_non_result_design_counts": {
-        "post_publication_notice": 1,
+        "post_publication_notice": 2,
         "study_protocol": 8
       },
       "design_counts": {
         "case_report": 1,
-        "commentary_or_editorial": 2,
-        "cross_sectional": 3,
-        "post_publication_notice": 1,
+        "commentary_or_editorial": 5,
+        "cross_sectional": 21,
+        "post_publication_notice": 2,
         "prospective_cohort": 1,
-        "qualitative_study": 3,
-        "randomised_controlled_trial": 12,
+        "qualitative_study": 8,
+        "randomised_controlled_trial": 14,
         "study_protocol": 8,
-        "systematic_review_or_meta_analysis": 2,
-        "unknown": 46
+        "systematic_review_or_meta_analysis": 4,
+        "unknown": 113
       },
       "integrity_status_counts": {
-        "unknown": 79
+        "unknown": 177
       },
       "effect_estimate_ready_cards": 0,
       "synthesis_status": "awaiting_structured_outcome_extraction_and_review",
@@ -184,18 +192,19 @@
       ],
       "preferred_designs": [],
       "protocol_status": "question_framework_defined",
-      "candidate_cards": 10,
-      "result_bearing_candidate_cards": 10,
+      "candidate_cards": 16,
+      "result_bearing_candidate_cards": 16,
       "excluded_non_result_cards": 0,
       "excluded_non_result_design_counts": {},
       "design_counts": {
+        "animal_study": 1,
         "non_randomised_intervention": 1,
         "randomised_controlled_trial": 3,
-        "systematic_review_or_meta_analysis": 1,
-        "unknown": 5
+        "systematic_review_or_meta_analysis": 2,
+        "unknown": 9
       },
       "integrity_status_counts": {
-        "unknown": 10
+        "unknown": 16
       },
       "effect_estimate_ready_cards": 0,
       "synthesis_status": "awaiting_structured_outcome_extraction_and_review",
@@ -216,12 +225,16 @@
       ],
       "preferred_designs": [],
       "protocol_status": "question_framework_defined",
-      "candidate_cards": 0,
-      "result_bearing_candidate_cards": 0,
+      "candidate_cards": 1,
+      "result_bearing_candidate_cards": 1,
       "excluded_non_result_cards": 0,
       "excluded_non_result_design_counts": {},
-      "design_counts": {},
-      "integrity_status_counts": {},
+      "design_counts": {
+        "unknown": 1
+      },
+      "integrity_status_counts": {
+        "unknown": 1
+      },
       "effect_estimate_ready_cards": 0,
       "synthesis_status": "awaiting_structured_outcome_extraction_and_review",
       "notice": "Candidate count is a navigation/triage measure, not an effect estimate or certainty assessment. Protocols and post-publication notices are separately counted and excluded from result-bearing synthesis. Quantitative readiness also requires human review and a non-retracted integrity state."
