@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "run_id": "46453684254",
+  "run_id": "46468413842",
   "code_revision": "2fa03deb34470a46307b6f7bdfa6d3187600b094",
-  "started_at": "2026-11-30T15:44:29.564607+00:00",
-  "finished_at": "2026-11-30T15:47:27.397505+00:00",
+  "started_at": "2026-11-30T17:01:09.905326+00:00",
+  "finished_at": "2026-11-30T17:02:51.915293+00:00",
   "source_provenance": [
     {
       "source": {
@@ -15,7 +15,7 @@
       },
       "sha256": "ec36669cf6544133c732e8dc820de35c891aece8cf636b9656f87f8665d25b53",
       "bytes": 28708184,
-      "collected_at": "2026-11-30T15:47:12.922757+00:00",
+      "collected_at": "2026-11-30T17:02:38.111146+00:00",
       "immutable_snapshot_sha256_uncompressed": "ec36669cf6544133c732e8dc820de35c891aece8cf636b9656f87f8665d25b53"
     },
     {
@@ -29,10 +29,10 @@
         "role": "candidate_company_discovery",
         "url": "https://api.company-information.service.gov.uk/search/companies"
       },
-      "sha256": "d6b2a1861d9c6a128b98b3b8cbd931df621b9bcf9ba35af0a193056dad5773f8",
+      "sha256": "9c91f2bf179df2e9ba8dbd1d55f1434cdd4050ffbb6d1e0ab18f1ee5506dd453",
       "bytes": 197483,
-      "collected_at": "2026-11-30T15:47:14.313752+00:00",
-      "immutable_snapshot_sha256_uncompressed": "d6b2a1861d9c6a128b98b3b8cbd931df621b9bcf9ba35af0a193056dad5773f8"
+      "collected_at": "2026-11-30T17:02:39.466165+00:00",
+      "immutable_snapshot_sha256_uncompressed": "9c91f2bf179df2e9ba8dbd1d55f1434cdd4050ffbb6d1e0ab18f1ee5506dd453"
     },
     {
       "source": {
@@ -42,10 +42,10 @@
         "role": "supplementary_bibliographic_metadata",
         "url": "https://api.crossref.org/works?query.bibliographic=vaping+OR+%22electronic+cigarette%22+OR+%22e-cigarette%22+OR+%22electronic+nicotine+delivery+system%22&rows=100&sort=published&order=desc&filter=from-pub-date%3A2003-01-01%2Cuntil-pub-date%3A2027-12-31%2Ctype%3Ajournal-article&select=DOI%2Ctitle%2Ccontainer-title%2Ctype%2Cpublished%2Cpublished-print%2Cpublished-online%2Cissued%2Ccreated%2CURL"
       },
-      "sha256": "766db621943e9a557bf90cead16434b4c4c6ed38467f30e9271f911370b98c5c",
+      "sha256": "219f8490807ee49ba3883a88a88cc1dc95cd16f487cfaaac6ec89243d500b4c0",
       "bytes": 107553,
-      "collected_at": "2026-11-30T15:47:08.348592+00:00",
-      "immutable_snapshot_sha256_uncompressed": "766db621943e9a557bf90cead16434b4c4c6ed38467f30e9271f911370b98c5c"
+      "collected_at": "2026-11-30T17:02:33.988333+00:00",
+      "immutable_snapshot_sha256_uncompressed": "219f8490807ee49ba3883a88a88cc1dc95cd16f487cfaaac6ec89243d500b4c0"
     },
     {
       "source": {
@@ -60,7 +60,7 @@
       },
       "sha256": "525864474be4a79b34ea8a97803a25a405fdfcbc874d4142f574d405cbef2fee",
       "bytes": 23697566,
-      "collected_at": "2026-11-30T15:47:10.784827+00:00",
+      "collected_at": "2026-11-30T17:02:36.202100+00:00",
       "immutable_snapshot_sha256_uncompressed": "525864474be4a79b34ea8a97803a25a405fdfcbc874d4142f574d405cbef2fee"
     },
     {
@@ -73,7 +73,7 @@
       },
       "sha256": "f870034568853da614a4747d2867423d3631a2770ac0e4893172651a9cff5ff0",
       "bytes": 10111707,
-      "collected_at": "2026-11-30T15:47:05.202931+00:00",
+      "collected_at": "2026-11-30T17:02:31.283188+00:00",
       "immutable_snapshot_sha256_uncompressed": "f870034568853da614a4747d2867423d3631a2770ac0e4893172651a9cff5ff0"
     },
     {
@@ -85,7 +85,7 @@
       },
       "sha256": "74b4e21921874dc8f33eaefb5aedb530c2c94fcfae8ea26b7079795e6e368f05",
       "bytes": 3503,
-      "collected_at": "2026-11-30T15:47:27.395886+00:00",
+      "collected_at": "2026-11-30T17:02:51.913789+00:00",
       "immutable_snapshot_sha256_uncompressed": "74b4e21921874dc8f33eaefb5aedb530c2c94fcfae8ea26b7079795e6e368f05"
     },
     {
@@ -94,10 +94,10 @@
         "id": "nhs_england_sdd_release_check",
         "series": "https://digital.nhs.uk/data-and-information/publications/statistical/smoking-drinking-and-drug-use-among-young-people-in-england"
       },
-      "sha256": "bf4664cbafefe6eccbcd82bb61781fa253e032d6273f08f5cf8c06be632beb97",
+      "sha256": "18b74ae05b7cdb6e6d694f2eeb9997a118f3df3a8ab4712942b59da040b1c042",
       "bytes": 1193,
-      "collected_at": "2026-11-30T15:47:25.577848+00:00",
-      "immutable_snapshot_sha256_uncompressed": "bf4664cbafefe6eccbcd82bb61781fa253e032d6273f08f5cf8c06be632beb97"
+      "collected_at": "2026-11-30T17:02:50.057320+00:00",
+      "immutable_snapshot_sha256_uncompressed": "18b74ae05b7cdb6e6d694f2eeb9997a118f3df3a8ab4712942b59da040b1c042"
     },
     {
       "source": {
@@ -105,10 +105,10 @@
         "resource_url": "https://files.digital.nhs.uk/17/54B245/sdd_2023_tab4.xlsx",
         "url": "https://digital.nhs.uk/data-and-information/publications/statistical/smoking-drinking-and-drug-use-among-young-people-in-england/2023/data-tables"
       },
-      "sha256": "dd39ef38dd8ba9ddac6aa094859bc9042d222784b51796595870b259070ed3e9",
+      "sha256": "3fe08a50be243043c7abfa55cde6bd411b59f7a1adf0c12fc6e71055404ecbf4",
       "bytes": 1094,
-      "collected_at": "2026-11-30T15:47:26.597583+00:00",
-      "immutable_snapshot_sha256_uncompressed": "dd39ef38dd8ba9ddac6aa094859bc9042d222784b51796595870b259070ed3e9"
+      "collected_at": "2026-11-30T17:02:50.673655+00:00",
+      "immutable_snapshot_sha256_uncompressed": "3fe08a50be243043c7abfa55cde6bd411b59f7a1adf0c12fc6e71055404ecbf4"
     },
     {
       "source": {
@@ -119,7 +119,7 @@
       },
       "sha256": "a47a2d69db4708853cd4e0f777137c043a8579ddcce6dff1f3c268be0daab004",
       "bytes": 100967,
-      "collected_at": "2026-11-30T15:47:27.313191+00:00",
+      "collected_at": "2026-11-30T17:02:51.416483+00:00",
       "immutable_snapshot_sha256_uncompressed": "a47a2d69db4708853cd4e0f777137c043a8579ddcce6dff1f3c268be0daab004"
     },
     {
@@ -128,10 +128,10 @@
         "resource_url": "https://www.ons.gov.uk/file?uri=%2Fpeoplepopulationandcommunity%2Fhealthandsocialcare%2Fhealthandlifeexpectancies%2Fdatasets%2Fecigaretteuseinengland%2F2024%2Fecigaretteuseinengland2024.xlsx",
         "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthandlifeexpectancies/datasets/ecigaretteuseinengland"
       },
-      "sha256": "34e1ea9fd6bcd77733b45d69a3f6983464b47268ad00017fdf5d6a1c5dde12cc",
+      "sha256": "2973adff7f2f05840fe3e1892d3972fc458bcd18927354e08ebb8af26f23ee3c",
       "bytes": 782,
-      "collected_at": "2026-11-30T15:47:24.116542+00:00",
-      "immutable_snapshot_sha256_uncompressed": "34e1ea9fd6bcd77733b45d69a3f6983464b47268ad00017fdf5d6a1c5dde12cc"
+      "collected_at": "2026-11-30T17:02:48.946166+00:00",
+      "immutable_snapshot_sha256_uncompressed": "2973adff7f2f05840fe3e1892d3972fc458bcd18927354e08ebb8af26f23ee3c"
     },
     {
       "source": {
@@ -139,10 +139,10 @@
         "query": "(\"Electronic Nicotine Delivery Systems\"[MeSH Terms] OR \"Vaping\"[MeSH Terms] OR vaping[Title/Abstract] OR e-cigarette*[Title/Abstract] OR electronic cigarette*[Title/Abstract])",
         "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils"
       },
-      "sha256": "1ab462affb6066d4d5f7c26a075feb11772a2b5eb857bf0e07c520bad2ce6da2",
-      "bytes": 349451,
-      "collected_at": "2026-11-30T15:47:06.408131+00:00",
-      "immutable_snapshot_sha256_uncompressed": "1ab462affb6066d4d5f7c26a075feb11772a2b5eb857bf0e07c520bad2ce6da2"
+      "sha256": "67e27c2ae4e577891ef6fbba7855022e4d0a4d553873233b01a262a91a1afa0f",
+      "bytes": 347690,
+      "collected_at": "2026-11-30T17:02:32.435054+00:00",
+      "immutable_snapshot_sha256_uncompressed": "67e27c2ae4e577891ef6fbba7855022e4d0a4d553873233b01a262a91a1afa0f"
     },
     {
       "source": {
@@ -154,7 +154,7 @@
       },
       "sha256": "695c3188f58babbd3689764902f6ae04f7adf04e9f47a32c4d0b7c40d85cd011",
       "bytes": 5101553,
-      "collected_at": "2026-11-30T15:47:38.897455+00:00",
+      "collected_at": "2026-11-30T17:03:02.780798+00:00",
       "immutable_snapshot_sha256_uncompressed": "695c3188f58babbd3689764902f6ae04f7adf04e9f47a32c4d0b7c40d85cd011"
     }
   ],

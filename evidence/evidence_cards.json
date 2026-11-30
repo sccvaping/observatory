@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "card_count": 922,
+  "card_count": 923,
   "study_design_counts": {
     "animal_study": 9,
     "case_control": 1,
     "case_report": 12,
     "case_series": 2,
-    "commentary_or_editorial": 27,
+    "commentary_or_editorial": 28,
     "cross_sectional": 56,
     "in_vitro": 3,
     "modelling_study": 1,
@@ -21,7 +21,7 @@
     "unknown": 591
   },
   "integrity_status_counts": {
-    "unknown": 922
+    "unknown": 923
   },
   "records": [
     {
@@ -595,6 +595,30 @@
       ],
       "integrity_status": "unknown",
       "open_access": true,
+      "synthesis_readiness": "metadata_classified_requires_outcome_extraction",
+      "human_review_status": "not_reviewed"
+    },
+    {
+      "evidence_id": "pmid:43110208",
+      "title": "Who should ask, and when? Safety, confidentiality, and vaping in pediatric surgical care.",
+      "year": "2026",
+      "journal": "Journal of pediatric surgery",
+      "pmid": "43110208",
+      "pmcid": null,
+      "doi": "10.1016/j.jpedsurg.2026.163613",
+      "sources": [
+        "pubmed_eutils"
+      ],
+      "publication_types": [
+        "Letter"
+      ],
+      "topic_tags": [],
+      "study_design": "commentary_or_editorial",
+      "study_design_basis": [
+        "letter"
+      ],
+      "integrity_status": "unknown",
+      "open_access": null,
       "synthesis_readiness": "metadata_classified_requires_outcome_extraction",
       "human_review_status": "not_reviewed"
     },
@@ -3470,12 +3494,11 @@
       "pmcid": "PMC13791968",
       "doi": "10.1590/1980-549720260059",
       "sources": [
-        "europe_pmc",
-        "pubmed_eutils"
+        "europe_pmc"
       ],
       "publication_types": [
-        "Journal Article",
-        "research-article"
+        "research-article",
+        "Journal Article"
       ],
       "topic_tags": [],
       "study_design": "unknown",
@@ -12499,8 +12522,7 @@
       "pmcid": null,
       "doi": "10.1016/j.bja.2026.08.002",
       "sources": [
-        "europe_pmc",
-        "pubmed_eutils"
+        "europe_pmc"
       ],
       "publication_types": [
         "Journal Article"
@@ -12511,7 +12533,7 @@
       "study_design": "unknown",
       "study_design_basis": [],
       "integrity_status": "unknown",
-      "open_access": null,
+      "open_access": false,
       "synthesis_readiness": "metadata_classified_requires_outcome_extraction",
       "human_review_status": "not_reviewed"
     },
