@@ -20,8 +20,8 @@
         "randomised_controlled_trial"
       ],
       "protocol_status": "question_framework_defined",
-      "candidate_cards": 68,
-      "result_bearing_candidate_cards": 62,
+      "candidate_cards": 66,
+      "result_bearing_candidate_cards": 60,
       "excluded_non_result_cards": 6,
       "excluded_non_result_design_counts": {
         "study_protocol": 6
@@ -32,11 +32,11 @@
         "qualitative_study": 1,
         "randomised_controlled_trial": 22,
         "study_protocol": 6,
-        "systematic_review_or_meta_analysis": 8,
-        "unknown": 27
+        "systematic_review_or_meta_analysis": 7,
+        "unknown": 26
       },
       "integrity_status_counts": {
-        "unknown": 68
+        "unknown": 66
       },
       "effect_estimate_ready_cards": 0,
       "synthesis_status": "awaiting_structured_outcome_extraction_and_review",
@@ -60,8 +60,8 @@
       ],
       "preferred_designs": [],
       "protocol_status": "question_framework_defined",
-      "candidate_cards": 93,
-      "result_bearing_candidate_cards": 88,
+      "candidate_cards": 88,
+      "result_bearing_candidate_cards": 83,
       "excluded_non_result_cards": 5,
       "excluded_non_result_design_counts": {
         "post_publication_notice": 3,
@@ -69,7 +69,7 @@
       },
       "design_counts": {
         "animal_study": 5,
-        "case_report": 5,
+        "case_report": 4,
         "commentary_or_editorial": 8,
         "cross_sectional": 2,
         "non_randomised_intervention": 2,
@@ -77,10 +77,10 @@
         "qualitative_study": 1,
         "randomised_controlled_trial": 12,
         "study_protocol": 2,
-        "unknown": 53
+        "unknown": 49
       },
       "integrity_status_counts": {
-        "unknown": 93
+        "unknown": 88
       },
       "effect_estimate_ready_cards": 0,
       "synthesis_status": "awaiting_structured_outcome_extraction_and_review",
@@ -148,8 +148,8 @@
       ],
       "preferred_designs": [],
       "protocol_status": "question_framework_defined",
-      "candidate_cards": 177,
-      "result_bearing_candidate_cards": 167,
+      "candidate_cards": 176,
+      "result_bearing_candidate_cards": 166,
       "excluded_non_result_cards": 10,
       "excluded_non_result_design_counts": {
         "post_publication_notice": 2,
@@ -158,17 +158,17 @@
       "design_counts": {
         "case_report": 1,
         "commentary_or_editorial": 5,
-        "cross_sectional": 21,
+        "cross_sectional": 19,
         "post_publication_notice": 2,
         "prospective_cohort": 1,
         "qualitative_study": 8,
         "randomised_controlled_trial": 14,
         "study_protocol": 8,
         "systematic_review_or_meta_analysis": 4,
-        "unknown": 113
+        "unknown": 114
       },
       "integrity_status_counts": {
-        "unknown": 177
+        "unknown": 176
       },
       "effect_estimate_ready_cards": 0,
       "synthesis_status": "awaiting_structured_outcome_extraction_and_review",
@@ -225,16 +225,12 @@
       ],
       "preferred_designs": [],
       "protocol_status": "question_framework_defined",
-      "candidate_cards": 1,
-      "result_bearing_candidate_cards": 1,
+      "candidate_cards": 0,
+      "result_bearing_candidate_cards": 0,
       "excluded_non_result_cards": 0,
       "excluded_non_result_design_counts": {},
-      "design_counts": {
-        "unknown": 1
-      },
-      "integrity_status_counts": {
-        "unknown": 1
-      },
+      "design_counts": {},
+      "integrity_status_counts": {},
       "effect_estimate_ready_cards": 0,
       "synthesis_status": "awaiting_structured_outcome_extraction_and_review",
       "notice": "Candidate count is a navigation/triage measure, not an effect estimate or certainty assessment. Protocols and post-publication notices are separately counted and excluded from result-bearing synthesis. Quantitative readiness also requires human review and a non-retracted integrity state."

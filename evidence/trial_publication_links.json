@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "trial_count_with_publication_references": 292,
-  "trials_with_matched_evidence_cards": 175,
-  "unique_referenced_pmids": 1239,
-  "unique_pmids_matched_to_evidence_cards": 373,
+  "trial_count_with_publication_references": 293,
+  "trials_with_matched_evidence_cards": 176,
+  "unique_referenced_pmids": 1240,
+  "unique_pmids_matched_to_evidence_cards": 374,
   "unmatched_referenced_pmids": [
     "10093176",
     "10170434",
@@ -874,8 +874,8 @@
   ],
   "reference_type_summary": {
     "BACKGROUND": {
-      "unique_pmids": 961,
-      "matched_pmids": 220,
+      "unique_pmids": 962,
+      "matched_pmids": 221,
       "unmatched_pmids": 741
     },
     "DERIVED": {
@@ -12171,6 +12171,24 @@
           "pmid": "37768593",
           "reference_type": "BACKGROUND",
           "matched_to_evidence_card": false
+        }
+      ]
+    },
+    {
+      "nct_id": "NCT07977112",
+      "brief_title": "FrESH Web Application With Peer-Led Counselling for Smoking and Vaping Cessation in Malaysian Secondary School Students",
+      "overall_status": "COMPLETED",
+      "has_results": false,
+      "publication_references": [
+        {
+          "pmid": "42145334",
+          "reference_type": "BACKGROUND",
+          "matched_to_evidence_card": true,
+          "evidence_id": "pmid:42145334",
+          "title": "Utility and usability testing of the FrESH (free from E-Cigarettes and smoking for health) web application: A qualitative study.",
+          "year": "2026",
+          "doi": "10.1177/20552076261443058",
+          "integrity_status": "unknown"
         }
       ]
     }
