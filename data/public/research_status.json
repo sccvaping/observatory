@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "project": "Vaping26",
-  "generated_at": "2026-12-07T17:15:02.621969+00:00",
+  "generated_at": "2026-12-14T22:51:09.798435+00:00",
   "publication_level": "aggregate_and_audit_metadata_only",
   "collectors": [
     {
@@ -26,13 +26,13 @@
       "collector": "crossref_retraction_watch",
       "evidence_role": "research_integrity_enrichment",
       "status": "records_downloaded",
-      "records": 69201
+      "records": 69403
     },
     {
       "collector": "clinical_trials",
       "evidence_role": "trial_registry",
       "status": "records_downloaded",
-      "records": 860
+      "records": 862
     },
     {
       "collector": "companies_house",
@@ -44,16 +44,10 @@
       "collector": "mhra_ecig",
       "evidence_role": "official_product_register",
       "status": "records_downloaded",
-      "records": 15
+      "records": 12
     },
     {
       "collector": "ons",
-      "evidence_role": "official_statistics_resource",
-      "status": "records_downloaded",
-      "records": 1
-    },
-    {
-      "collector": "nhs_england",
       "evidence_role": "official_statistics_resource",
       "status": "records_downloaded",
       "records": 1
@@ -68,18 +62,23 @@
       "collector": "newsapi_leads",
       "evidence_role": "discovery_lead_only",
       "status": "records_downloaded",
-      "records": 4
+      "records": 6
     }
   ],
-  "source_failures": [],
+  "source_failures": [
+    {
+      "collector": "nhs_england",
+      "status": "failed"
+    }
+  ],
   "source_coverage": {
     "registered_sources": 43,
     "implemented_sources": 14,
     "attempted_sources": 11,
-    "successful_sources": 11,
-    "evidence_successful_sources": 10,
+    "successful_sources": 10,
+    "evidence_successful_sources": 9,
     "discovery_successful_sources": 1,
-    "failed_attempts": 0,
+    "failed_attempts": 1,
     "health_successful_sources": 5,
     "no_silent_disappearance": true
   },
