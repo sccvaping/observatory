@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "card_count": 901,
+  "card_count": 899,
   "study_design_counts": {
     "animal_study": 8,
     "case_control": 1,
@@ -17,11 +17,11 @@
     "randomised_controlled_trial": 102,
     "retrospective_cohort": 1,
     "study_protocol": 37,
-    "systematic_review_or_meta_analysis": 34,
-    "unknown": 576
+    "systematic_review_or_meta_analysis": 33,
+    "unknown": 575
   },
   "integrity_status_counts": {
-    "unknown": 901
+    "unknown": 899
   },
   "records": [
     {
@@ -411,6 +411,32 @@
         "Journal Article"
       ],
       "topic_tags": [],
+      "study_design": "unknown",
+      "study_design_basis": [],
+      "integrity_status": "unknown",
+      "open_access": null,
+      "synthesis_readiness": "metadata_classified_requires_outcome_extraction",
+      "human_review_status": "not_reviewed"
+    },
+    {
+      "evidence_id": "pmid:43018235",
+      "title": "Comparative Harm Perceptions of Vaping Nicotine Relative to Vaping or Smoking Cannabis and Their Associations With Adolescent Use Status.",
+      "year": "2027",
+      "journal": "Public health reports (Washington, D.C. : 1974)",
+      "pmid": "43018235",
+      "pmcid": "PMC13764002",
+      "doi": "10.1177/00333549261497276",
+      "sources": [
+        "europe_pmc",
+        "pubmed_eutils"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "research-article"
+      ],
+      "topic_tags": [
+        "youth"
+      ],
       "study_design": "unknown",
       "study_design_basis": [],
       "integrity_status": "unknown",
@@ -3293,12 +3319,11 @@
       "pmcid": "PMC13819816",
       "doi": "10.1111/add.70598",
       "sources": [
-        "europe_pmc",
-        "pubmed_eutils"
+        "europe_pmc"
       ],
       "publication_types": [
-        "Journal Article",
-        "research-article"
+        "research-article",
+        "Journal Article"
       ],
       "topic_tags": [
         "cessation"
@@ -6015,31 +6040,6 @@
       "human_review_status": "not_reviewed"
     },
     {
-      "evidence_id": "pmid:42712513",
-      "title": "New teenage challenge: vaping and pregnancy.",
-      "year": "2026",
-      "journal": "Frontiers in medicine",
-      "pmid": "42712513",
-      "pmcid": "PMC13550211",
-      "doi": "10.3389/fmed.2026.1940178",
-      "sources": [
-        "europe_pmc"
-      ],
-      "publication_types": [
-        "brief-report",
-        "Journal Article"
-      ],
-      "topic_tags": [
-        "youth"
-      ],
-      "study_design": "unknown",
-      "study_design_basis": [],
-      "integrity_status": "unknown",
-      "open_access": true,
-      "synthesis_readiness": "metadata_classified_requires_outcome_extraction",
-      "human_review_status": "not_reviewed"
-    },
-    {
       "evidence_id": "pmid:43139046",
       "title": "New UK vaping tax comes into force.",
       "year": "2026",
@@ -6281,12 +6281,11 @@
       "pmcid": "PMC13623057",
       "doi": "10.1111/jgs.70748",
       "sources": [
-        "europe_pmc",
-        "pubmed_eutils"
+        "europe_pmc"
       ],
       "publication_types": [
-        "Journal Article",
-        "research-article"
+        "research-article",
+        "Journal Article"
       ],
       "topic_tags": [],
       "study_design": "unknown",
@@ -6995,7 +6994,8 @@
       "pmcid": null,
       "doi": "10.7812/tpp/26.069",
       "sources": [
-        "europe_pmc"
+        "europe_pmc",
+        "pubmed_eutils"
       ],
       "publication_types": [
         "Journal Article"
@@ -7006,7 +7006,7 @@
         "randomized trial"
       ],
       "integrity_status": "unknown",
-      "open_access": false,
+      "open_access": null,
       "synthesis_readiness": "metadata_classified_requires_outcome_extraction",
       "human_review_status": "not_reviewed"
     },
@@ -7317,20 +7317,21 @@
       "year": "2026",
       "journal": "Preventive medicine reports",
       "pmid": "43182303",
-      "pmcid": null,
+      "pmcid": "PMC13863553",
       "doi": "10.1016/j.pmedr.2026.103748",
       "sources": [
         "europe_pmc",
         "pubmed_eutils"
       ],
       "publication_types": [
-        "Journal Article"
+        "Journal Article",
+        "brief-report"
       ],
       "topic_tags": [],
       "study_design": "unknown",
       "study_design_basis": [],
       "integrity_status": "unknown",
-      "open_access": null,
+      "open_access": true,
       "synthesis_readiness": "metadata_classified_requires_outcome_extraction",
       "human_review_status": "not_reviewed"
     },
@@ -8127,12 +8128,13 @@
       "year": "2026",
       "journal": "Nicotine & tobacco research : official journal of the Society for Research on Nicotine and Tobacco",
       "pmid": "43055682",
-      "pmcid": null,
+      "pmcid": "PMC13866101",
       "doi": "10.1093/ntr/ntag248",
       "sources": [
         "europe_pmc"
       ],
       "publication_types": [
+        "research-article",
         "Journal Article"
       ],
       "topic_tags": [],
@@ -10357,7 +10359,7 @@
       "year": "2026",
       "journal": "American journal of physiology. Heart and circulatory physiology",
       "pmid": "42932969",
-      "pmcid": null,
+      "pmcid": "PMC13868175",
       "doi": "10.1152/ajpheart.90244.2026",
       "sources": [
         "europe_pmc",
@@ -10365,7 +10367,8 @@
       ],
       "publication_types": [
         "Comparative Study",
-        "Journal Article"
+        "Journal Article",
+        "research-article"
       ],
       "topic_tags": [
         "cardiovascular"
@@ -10478,31 +10481,6 @@
       "study_design_basis": [],
       "integrity_status": "unknown",
       "open_access": true,
-      "synthesis_readiness": "metadata_classified_requires_outcome_extraction",
-      "human_review_status": "not_reviewed"
-    },
-    {
-      "evidence_id": "pmid:43018235",
-      "title": "Comparative Harm Perceptions of Vaping Nicotine Relative to Vaping or Smoking Cannabis and Their Associations With Adolescent Use Status.",
-      "year": "2026",
-      "journal": "Public health reports (Washington, D.C. : 1974)",
-      "pmid": "43018235",
-      "pmcid": "PMC13764002",
-      "doi": "10.1177/00333549261497276",
-      "sources": [
-        "europe_pmc"
-      ],
-      "publication_types": [
-        "research-article",
-        "Journal Article"
-      ],
-      "topic_tags": [
-        "youth"
-      ],
-      "study_design": "unknown",
-      "study_design_basis": [],
-      "integrity_status": "unknown",
-      "open_access": false,
       "synthesis_readiness": "metadata_classified_requires_outcome_extraction",
       "human_review_status": "not_reviewed"
     },
@@ -12586,34 +12564,6 @@
       ],
       "integrity_status": "unknown",
       "open_access": true,
-      "synthesis_readiness": "metadata_classified_requires_outcome_extraction",
-      "human_review_status": "not_reviewed"
-    },
-    {
-      "evidence_id": "pmid:42695308",
-      "title": "Acute Effects of Electronic Cigarettes and Heated Tobacco Products on Vascular Stiffness: A Systematic Review and Meta-Analysis.",
-      "year": "2026",
-      "journal": "Current cardiology reviews",
-      "pmid": "42695308",
-      "pmcid": null,
-      "doi": "10.2174/011573403x481596260810100109",
-      "sources": [
-        "europe_pmc"
-      ],
-      "publication_types": [
-        "Meta-Analysis",
-        "Journal Article"
-      ],
-      "topic_tags": [
-        "cardiovascular"
-      ],
-      "study_design": "systematic_review_or_meta_analysis",
-      "study_design_basis": [
-        "systematic review",
-        "meta-analysis"
-      ],
-      "integrity_status": "unknown",
-      "open_access": false,
       "synthesis_readiness": "metadata_classified_requires_outcome_extraction",
       "human_review_status": "not_reviewed"
     },
