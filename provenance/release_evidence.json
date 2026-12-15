@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "run_id": "49412654980",
-  "code_revision": "2fa03deb34470a46307b6f7bdfa6d3187600b094",
-  "started_at": "2026-12-14T22:49:05.595875+00:00",
-  "finished_at": "2026-12-14T22:50:45.881011+00:00",
+  "run_id": "49535878823",
+  "code_revision": "3a1a2bf956cf66a6238b062c1461afc581d2b1c2",
+  "started_at": "2026-12-15T12:05:44.376599+00:00",
+  "finished_at": "2026-12-15T12:11:51.751048+00:00",
   "source_provenance": [
     {
       "source": {
@@ -15,7 +15,7 @@
       },
       "sha256": "d9062fb48b1ba6b3496478bc7d38b9d21c2237ec9b0c567c34ed6db3638afeb8",
       "bytes": 28822553,
-      "collected_at": "2026-12-14T22:50:31.493837+00:00",
+      "collected_at": "2026-12-15T12:11:35.981350+00:00",
       "immutable_snapshot_sha256_uncompressed": "d9062fb48b1ba6b3496478bc7d38b9d21c2237ec9b0c567c34ed6db3638afeb8"
     },
     {
@@ -31,7 +31,7 @@
       },
       "sha256": "5a852f3867f9bdc24a38c312bd3b04d15e33e30f03b17957df5d3db6ff547b6a",
       "bytes": 197508,
-      "collected_at": "2026-12-14T22:50:33.216010+00:00",
+      "collected_at": "2026-12-15T12:11:37.716471+00:00",
       "immutable_snapshot_sha256_uncompressed": "5a852f3867f9bdc24a38c312bd3b04d15e33e30f03b17957df5d3db6ff547b6a"
     },
     {
@@ -42,10 +42,10 @@
         "role": "supplementary_bibliographic_metadata",
         "url": "https://api.crossref.org/works?query.bibliographic=vaping+OR+%22electronic+cigarette%22+OR+%22e-cigarette%22+OR+%22electronic+nicotine+delivery+system%22&rows=100&sort=published&order=desc&filter=from-pub-date%3A2003-01-01%2Cuntil-pub-date%3A2027-12-31%2Ctype%3Ajournal-article&select=DOI%2Ctitle%2Ccontainer-title%2Ctype%2Cpublished%2Cpublished-print%2Cpublished-online%2Cissued%2Ccreated%2CURL"
       },
-      "sha256": "b8a722064df22c993e3cc9148c0240cbc21781e207a301107bda7aaf2c24b89d",
-      "bytes": 107141,
-      "collected_at": "2026-12-14T22:50:27.008554+00:00",
-      "immutable_snapshot_sha256_uncompressed": "b8a722064df22c993e3cc9148c0240cbc21781e207a301107bda7aaf2c24b89d"
+      "sha256": "4bb50adc39e30eada8a09ba3156a46d483ffbb0d8111723d924a8d7e78f54a1c",
+      "bytes": 107165,
+      "collected_at": "2026-12-15T12:11:30.104697+00:00",
+      "immutable_snapshot_sha256_uncompressed": "4bb50adc39e30eada8a09ba3156a46d483ffbb0d8111723d924a8d7e78f54a1c"
     },
     {
       "source": {
@@ -54,27 +54,14 @@
         "id": "crossref_retraction_watch",
         "matching": "local_original_paper_doi_or_pmid",
         "role": "research_integrity_enrichment",
-        "source_bytes": 68829579,
-        "source_sha256": "3d67061fa9e11cc378e57bc338bfe53088c1d314b027b76fb3ec2c4d33bf1061",
+        "source_bytes": 68846851,
+        "source_sha256": "6ffe6c8a5bc37b604708788b54bde6b276595b1844b262672b15c6fcddd32d94",
         "url": "https://gitlab.com/crossref/retraction-watch-data/-/raw/main/retraction_watch.csv"
       },
-      "sha256": "5d26045eb2fec8699992289741725896912ba1f781d7ab8eab57cef615d5e0ed",
-      "bytes": 23842163,
-      "collected_at": "2026-12-14T22:50:29.144310+00:00",
-      "immutable_snapshot_sha256_uncompressed": "5d26045eb2fec8699992289741725896912ba1f781d7ab8eab57cef615d5e0ed"
-    },
-    {
-      "source": {
-        "id": "europe_pmc",
-        "pagination": "cursorMark",
-        "query": "(vaping OR \"electronic cigarette\" OR \"e-cigarette\")",
-        "result_type": "core",
-        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28vaping+OR+%22electronic+cigarette%22+OR+%22e-cigarette%22%29+sort_date%3Ay&format=json&resultType=core&pageSize=100&cursorMark=%2A"
-      },
-      "sha256": "65c4b8072925af067da6988c12fabfbe03d773002f2f22d8dc76f87fef0fe393",
-      "bytes": 10183699,
-      "collected_at": "2026-12-14T22:50:25.211330+00:00",
-      "immutable_snapshot_sha256_uncompressed": "65c4b8072925af067da6988c12fabfbe03d773002f2f22d8dc76f87fef0fe393"
+      "sha256": "14f15bbc4337635bdb4b53323d80e11222d45f1dfc364c174c30092023b32d6d",
+      "bytes": 23847243,
+      "collected_at": "2026-12-15T12:11:32.452970+00:00",
+      "immutable_snapshot_sha256_uncompressed": "14f15bbc4337635bdb4b53323d80e11222d45f1dfc364c174c30092023b32d6d"
     },
     {
       "source": {
@@ -85,7 +72,7 @@
       },
       "sha256": "3e24c927ff4d76e7ee2f777741520cb4864f48a60bc9fd40242571fc8fad95bc",
       "bytes": 5919,
-      "collected_at": "2026-12-14T22:50:45.879700+00:00",
+      "collected_at": "2026-12-15T12:11:51.749350+00:00",
       "immutable_snapshot_sha256_uncompressed": "3e24c927ff4d76e7ee2f777741520cb4864f48a60bc9fd40242571fc8fad95bc"
     },
     {
@@ -97,7 +84,7 @@
       },
       "sha256": "a47a2d69db4708853cd4e0f777137c043a8579ddcce6dff1f3c268be0daab004",
       "bytes": 100967,
-      "collected_at": "2026-12-14T22:50:45.694334+00:00",
+      "collected_at": "2026-12-15T12:11:51.606807+00:00",
       "immutable_snapshot_sha256_uncompressed": "a47a2d69db4708853cd4e0f777137c043a8579ddcce6dff1f3c268be0daab004"
     },
     {
@@ -106,10 +93,10 @@
         "resource_url": "https://www.ons.gov.uk/file?uri=%2Fpeoplepopulationandcommunity%2Fhealthandsocialcare%2Fhealthandlifeexpectancies%2Fdatasets%2Fecigaretteuseinengland%2F2024%2Fecigaretteuseinengland2024.xlsx",
         "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthandlifeexpectancies/datasets/ecigaretteuseinengland"
       },
-      "sha256": "56b4a12057e20e3c837d684f6d51dea72681f7ea40f6377bb0d29819352cf6d3",
+      "sha256": "670e6cd620a0bc5d4687c496d9df97a665dfa4243591e12bbfa09f1915a6a62a",
       "bytes": 782,
-      "collected_at": "2026-12-14T22:50:43.251588+00:00",
-      "immutable_snapshot_sha256_uncompressed": "56b4a12057e20e3c837d684f6d51dea72681f7ea40f6377bb0d29819352cf6d3"
+      "collected_at": "2026-12-15T12:11:47.912231+00:00",
+      "immutable_snapshot_sha256_uncompressed": "670e6cd620a0bc5d4687c496d9df97a665dfa4243591e12bbfa09f1915a6a62a"
     },
     {
       "source": {
@@ -117,23 +104,23 @@
         "query": "(\"Electronic Nicotine Delivery Systems\"[MeSH Terms] OR \"Vaping\"[MeSH Terms] OR vaping[Title/Abstract] OR e-cigarette*[Title/Abstract] OR electronic cigarette*[Title/Abstract])",
         "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils"
       },
-      "sha256": "c70c7cf9e44edd96fccc042a419449e21715c7b5d5bb6a10faff9f5bcb7feaf8",
-      "bytes": 338946,
-      "collected_at": "2026-12-14T22:50:26.670519+00:00",
-      "immutable_snapshot_sha256_uncompressed": "c70c7cf9e44edd96fccc042a419449e21715c7b5d5bb6a10faff9f5bcb7feaf8"
+      "sha256": "1284dc54f4226de8dd7aebf9e046aeb0ffbc9d10ec95ad4f1f3e27e1411ebb6a",
+      "bytes": 339867,
+      "collected_at": "2026-12-15T12:11:27.146274+00:00",
+      "immutable_snapshot_sha256_uncompressed": "1284dc54f4226de8dd7aebf9e046aeb0ffbc9d10ec95ad4f1f3e27e1411ebb6a"
     },
     {
       "source": {
         "evidence_role": "identifier_based_publication_recovery",
         "id": "clinicaltrials_pubmed_recovery",
         "method": "ESummary exact PMID batches",
-        "requested_unique_pmids": 1237,
+        "requested_unique_pmids": 1240,
         "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi"
       },
-      "sha256": "e0e2275993265e20b5620bc218352677bf48faeae3256e3601aca4b62c18a5b0",
-      "bytes": 5109156,
-      "collected_at": "2026-12-14T22:50:58.354889+00:00",
-      "immutable_snapshot_sha256_uncompressed": "e0e2275993265e20b5620bc218352677bf48faeae3256e3601aca4b62c18a5b0"
+      "sha256": "bec796f65c12b070d3b7629dccf9129da31da08bf96b9e535cf66d6ba78f9ad7",
+      "bytes": 5125994,
+      "collected_at": "2026-12-15T12:12:04.455625+00:00",
+      "immutable_snapshot_sha256_uncompressed": "bec796f65c12b070d3b7629dccf9129da31da08bf96b9e535cf66d6ba78f9ad7"
     }
   ],
   "notice": "Compact audit record only; raw/private source records, secrets and collector contact details remain outside the public repository."
