@@ -1,11 +1,11 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-22T08:18:30.958607+00:00",
+  "generated_at": "2026-12-22T08:37:34.360176+00:00",
   "publication_contract": "deny-by-default-v2",
   "files": [
     {
       "path": "data/public/research_status.json",
-      "sha256": "5d9d07a23e1d58a413af04b78b83fa769d497ce857ca4a39883f5d25a5678119",
+      "sha256": "427f8b74dd2e928aa2fd9536b361e44145b597eef7ab135cb810782f4bbf6bd9",
       "bytes": 2463
     },
     {
@@ -20,7 +20,7 @@
     },
     {
       "path": "evidence/health_evidence_summary.json",
-      "sha256": "e050748fa5aa8eeb0ec50c861d81edd0e36ebbbff43eba93c547cd1b7caf8f16",
+      "sha256": "77b72fef8e70eee6158fa5bba8d9135e024303108fe993d67187823f0b17d7b8",
       "bytes": 15502
     },
     {
@@ -45,17 +45,17 @@
     },
     {
       "path": "provenance/release_evidence.json",
-      "sha256": "528dceb6a8f32e146480f4517029a7348b07b11569c9ca5d2ff535ce00ccad4c",
+      "sha256": "260e8b4b9594ae8c075b76185620a66d3683121945f7da2db6c382a3e885a99d",
       "bytes": 8727
     },
     {
       "path": "provenance/source_coverage.json",
-      "sha256": "428ac470a12ca82133d36b253f6c11997552c5ace9f49a6d28211fd66d581ab3",
+      "sha256": "401a42f13e3e199c3b7712c5eb6ccdf3a4dd289372ad6b5d6c6729d4ee6266a7",
       "bytes": 14969
     },
     {
       "path": "provenance/source_register.json",
-      "sha256": "8ac35de348893f4bad04d5a0d9c5e65a7176a944b5fe8d49d587e983c4885473",
+      "sha256": "ff650249ea05c1264945edac5cca939164717a22c0d540f2d57076572cf715e7",
       "bytes": 19313
     },
     {
