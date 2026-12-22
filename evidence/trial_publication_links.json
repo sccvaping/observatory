@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "trial_count_with_publication_references": 293,
+  "trial_count_with_publication_references": 294,
   "trials_with_matched_evidence_cards": 176,
-  "unique_referenced_pmids": 1240,
+  "unique_referenced_pmids": 1245,
   "unique_pmids_matched_to_evidence_cards": 374,
   "unmatched_referenced_pmids": [
     "10093176",
@@ -188,6 +188,7 @@
     "20170528",
     "20172508",
     "20204992",
+    "20207674",
     "2030191",
     "20347232",
     "20515211",
@@ -324,6 +325,7 @@
     "24686476",
     "24698295",
     "24795473",
+    "24819934",
     "24854418",
     "24893290",
     "24893602",
@@ -583,6 +585,7 @@
     "32404518",
     "32414381",
     "32415381",
+    "32458503",
     "32501274",
     "32538283",
     "32551736",
@@ -605,6 +608,7 @@
     "33158819",
     "33184277",
     "33226690",
+    "33277655",
     "33291649",
     "33323269",
     "33368844",
@@ -753,6 +757,7 @@
     "38389804",
     "38393754",
     "38486708",
+    "38528543",
     "38531658",
     "38541672",
     "38557209",
@@ -874,9 +879,9 @@
   ],
   "reference_type_summary": {
     "BACKGROUND": {
-      "unique_pmids": 962,
+      "unique_pmids": 967,
       "matched_pmids": 221,
-      "unmatched_pmids": 741
+      "unmatched_pmids": 746
     },
     "DERIVED": {
       "unique_pmids": 251,
@@ -12189,6 +12194,39 @@
           "year": "2026",
           "doi": "10.1177/20552076261443058",
           "integrity_status": "unknown"
+        }
+      ]
+    },
+    {
+      "nct_id": "NCT08005179",
+      "brief_title": "Smoking and Nicotine Use After Discharge From a Mental Health Hospital",
+      "overall_status": "NOT_YET_RECRUITING",
+      "has_results": false,
+      "publication_references": [
+        {
+          "pmid": "38528543",
+          "reference_type": "BACKGROUND",
+          "matched_to_evidence_card": false
+        },
+        {
+          "pmid": "32458503",
+          "reference_type": "BACKGROUND",
+          "matched_to_evidence_card": false
+        },
+        {
+          "pmid": "33277655",
+          "reference_type": "BACKGROUND",
+          "matched_to_evidence_card": false
+        },
+        {
+          "pmid": "20207674",
+          "reference_type": "BACKGROUND",
+          "matched_to_evidence_card": false
+        },
+        {
+          "pmid": "24819934",
+          "reference_type": "BACKGROUND",
+          "matched_to_evidence_card": false
         }
       ]
     }

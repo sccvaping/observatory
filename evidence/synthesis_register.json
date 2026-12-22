@@ -20,23 +20,23 @@
         "randomised_controlled_trial"
       ],
       "protocol_status": "question_framework_defined",
-      "candidate_cards": 67,
+      "candidate_cards": 68,
       "result_bearing_candidate_cards": 61,
-      "excluded_non_result_cards": 6,
+      "excluded_non_result_cards": 7,
       "excluded_non_result_design_counts": {
-        "study_protocol": 6
+        "study_protocol": 7
       },
       "design_counts": {
         "cross_sectional": 3,
         "non_randomised_intervention": 2,
         "qualitative_study": 1,
         "randomised_controlled_trial": 22,
-        "study_protocol": 6,
+        "study_protocol": 7,
         "systematic_review_or_meta_analysis": 6,
         "unknown": 27
       },
       "integrity_status_counts": {
-        "unknown": 67
+        "unknown": 68
       },
       "effect_estimate_ready_cards": 0,
       "synthesis_status": "awaiting_structured_outcome_extraction_and_review",

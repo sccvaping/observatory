@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "card_count": 895,
+  "card_count": 899,
   "study_design_counts": {
     "animal_study": 8,
     "case_control": 1,
@@ -14,14 +14,14 @@
     "post_publication_notice": 4,
     "prospective_cohort": 3,
     "qualitative_study": 18,
-    "randomised_controlled_trial": 104,
+    "randomised_controlled_trial": 105,
     "retrospective_cohort": 1,
-    "study_protocol": 36,
+    "study_protocol": 37,
     "systematic_review_or_meta_analysis": 32,
-    "unknown": 574
+    "unknown": 576
   },
   "integrity_status_counts": {
-    "unknown": 895
+    "unknown": 899
   },
   "records": [
     {
@@ -491,6 +491,29 @@
       "human_review_status": "not_reviewed"
     },
     {
+      "evidence_id": "pmid:43056846",
+      "title": "E-cigarette policy at the crossroads: divergent national translation of shared cessation evidence across eight jurisdictions.",
+      "year": "2027",
+      "journal": "The International journal on drug policy",
+      "pmid": "43056846",
+      "pmcid": null,
+      "doi": "10.1016/j.drugpo.2026.105587",
+      "sources": [
+        "europe_pmc",
+        "pubmed_eutils"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topic_tags": [],
+      "study_design": "unknown",
+      "study_design_basis": [],
+      "integrity_status": "unknown",
+      "open_access": null,
+      "synthesis_readiness": "metadata_classified_requires_outcome_extraction",
+      "human_review_status": "not_reviewed"
+    },
+    {
       "evidence_id": "pmid:42720193",
       "title": "Development and Validation of the Stress Burden of Electronic Cigarette Smoking Scale (SBECSS) Among Adult Dual Users.",
       "year": "2027",
@@ -938,8 +961,7 @@
       "pmcid": null,
       "doi": "10.1093/ntr/ntag262",
       "sources": [
-        "europe_pmc",
-        "pubmed_eutils"
+        "europe_pmc"
       ],
       "publication_types": [
         "Journal Article"
@@ -950,7 +972,7 @@
       "study_design": "unknown",
       "study_design_basis": [],
       "integrity_status": "unknown",
-      "open_access": null,
+      "open_access": false,
       "synthesis_readiness": "metadata_classified_requires_outcome_extraction",
       "human_review_status": "not_reviewed"
     },
@@ -2196,8 +2218,7 @@
       "pmcid": null,
       "doi": "10.7326/annals-26-02785",
       "sources": [
-        "europe_pmc",
-        "pubmed_eutils"
+        "europe_pmc"
       ],
       "publication_types": [
         "Journal Article"
@@ -2206,7 +2227,7 @@
       "study_design": "unknown",
       "study_design_basis": [],
       "integrity_status": "unknown",
-      "open_access": null,
+      "open_access": false,
       "synthesis_readiness": "metadata_classified_requires_outcome_extraction",
       "human_review_status": "not_reviewed"
     },
@@ -5797,6 +5818,32 @@
       "human_review_status": "not_reviewed"
     },
     {
+      "evidence_id": "pmid:43223645",
+      "title": "Nicotine vaping products vs. varenicline for smoking cessation among people experiencing social disadvantage in Australia: A study protocol for a randomised controlled trial (Break the Habit Study).",
+      "year": "2026",
+      "journal": "Addiction (Abingdon, England)",
+      "pmid": "43223645",
+      "pmcid": null,
+      "doi": "10.1111/add.70728",
+      "sources": [
+        "pubmed_eutils"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topic_tags": [
+        "cessation"
+      ],
+      "study_design": "study_protocol",
+      "study_design_basis": [
+        "title/publication type identifies a protocol rather than completed results"
+      ],
+      "integrity_status": "unknown",
+      "open_access": null,
+      "synthesis_readiness": "metadata_classified_requires_outcome_extraction",
+      "human_review_status": "not_reviewed"
+    },
+    {
       "evidence_id": "pmid:42843301",
       "title": "Nicotine vaping and conventional tobacco product use among adults in the United States stratified by substance use disorder severity: A cross-sectional analysis.",
       "year": "2026",
@@ -6384,6 +6431,30 @@
       "study_design_basis": [],
       "integrity_status": "unknown",
       "open_access": false,
+      "synthesis_readiness": "metadata_classified_requires_outcome_extraction",
+      "human_review_status": "not_reviewed"
+    },
+    {
+      "evidence_id": "pmid:43221835",
+      "title": "Modifying cigarette and vape waste knowledge, harm perceptions, regulatory attitudes, and behavior in college students: Results of a randomized controlled trial.",
+      "year": "2026",
+      "journal": "Nicotine & tobacco research : official journal of the Society for Research on Nicotine and Tobacco",
+      "pmid": "43221835",
+      "pmcid": null,
+      "doi": "10.1093/ntr/ntag286",
+      "sources": [
+        "pubmed_eutils"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topic_tags": [],
+      "study_design": "randomised_controlled_trial",
+      "study_design_basis": [
+        "randomized controlled trial"
+      ],
+      "integrity_status": "unknown",
+      "open_access": null,
       "synthesis_readiness": "metadata_classified_requires_outcome_extraction",
       "human_review_status": "not_reviewed"
     },
@@ -8590,6 +8661,28 @@
       "human_review_status": "not_reviewed"
     },
     {
+      "evidence_id": "pmid:43220439",
+      "title": "Emerging Kratom and 7-Hydroxymitragynine Vaping Exposure, Chemistry, Toxicology, and Public Health Relevance.",
+      "year": "2026",
+      "journal": "Chemical research in toxicology",
+      "pmid": "43220439",
+      "pmcid": null,
+      "doi": "10.1021/acs.chemrestox.6c00501",
+      "sources": [
+        "pubmed_eutils"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topic_tags": [],
+      "study_design": "unknown",
+      "study_design_basis": [],
+      "integrity_status": "unknown",
+      "open_access": null,
+      "synthesis_readiness": "metadata_classified_requires_outcome_extraction",
+      "human_review_status": "not_reviewed"
+    },
+    {
       "evidence_id": "pmid:43016347",
       "title": "Emergence of etomidate in Singapore.",
       "year": "2026",
@@ -9203,28 +9296,6 @@
       "pmid": "42821413",
       "pmcid": null,
       "doi": "10.1037/pha0000883",
-      "sources": [
-        "europe_pmc"
-      ],
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topic_tags": [],
-      "study_design": "unknown",
-      "study_design_basis": [],
-      "integrity_status": "unknown",
-      "open_access": false,
-      "synthesis_readiness": "metadata_classified_requires_outcome_extraction",
-      "human_review_status": "not_reviewed"
-    },
-    {
-      "evidence_id": "pmid:43056846",
-      "title": "E-cigarette policy at the crossroads: divergent national translation of shared cessation evidence across eight jurisdictions.",
-      "year": "2026",
-      "journal": "The International journal on drug policy",
-      "pmid": "43056846",
-      "pmcid": null,
-      "doi": "10.1016/j.drugpo.2026.105587",
       "sources": [
         "europe_pmc"
       ],
@@ -10280,18 +10351,17 @@
       "pmcid": null,
       "doi": "10.1542/pir.2025-006794",
       "sources": [
-        "europe_pmc",
-        "pubmed_eutils"
+        "europe_pmc"
       ],
       "publication_types": [
-        "Journal Article",
-        "Review"
+        "Review",
+        "Journal Article"
       ],
       "topic_tags": [],
       "study_design": "unknown",
       "study_design_basis": [],
       "integrity_status": "unknown",
-      "open_access": null,
+      "open_access": false,
       "synthesis_readiness": "metadata_classified_requires_outcome_extraction",
       "human_review_status": "not_reviewed"
     },
@@ -12321,6 +12391,28 @@
       "study_design_basis": [],
       "integrity_status": "unknown",
       "open_access": false,
+      "synthesis_readiness": "metadata_classified_requires_outcome_extraction",
+      "human_review_status": "not_reviewed"
+    },
+    {
+      "evidence_id": "pmid:43220437",
+      "title": "Aerosol Emission and Dosimetric Implications from Technologically Different Electronic Nicotine Devices: Surge vs. IQOS vs. Tank-Style Electronic Cigarettes.",
+      "year": "2026",
+      "journal": "Chemical research in toxicology",
+      "pmid": "43220437",
+      "pmcid": null,
+      "doi": "10.1021/acs.chemrestox.6c00258",
+      "sources": [
+        "pubmed_eutils"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topic_tags": [],
+      "study_design": "unknown",
+      "study_design_basis": [],
+      "integrity_status": "unknown",
+      "open_access": null,
       "synthesis_readiness": "metadata_classified_requires_outcome_extraction",
       "human_review_status": "not_reviewed"
     },
