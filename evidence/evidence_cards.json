@@ -1,27 +1,26 @@
 {
   "schema_version": 1,
-  "card_count": 899,
+  "card_count": 901,
   "study_design_counts": {
     "animal_study": 8,
-    "case_control": 1,
     "case_report": 9,
     "case_series": 2,
-    "commentary_or_editorial": 26,
-    "cross_sectional": 57,
+    "commentary_or_editorial": 28,
+    "cross_sectional": 58,
     "in_vitro": 2,
     "modelling_study": 1,
     "non_randomised_intervention": 17,
     "post_publication_notice": 4,
     "prospective_cohort": 3,
     "qualitative_study": 18,
-    "randomised_controlled_trial": 105,
+    "randomised_controlled_trial": 106,
     "retrospective_cohort": 1,
     "study_protocol": 37,
     "systematic_review_or_meta_analysis": 32,
-    "unknown": 576
+    "unknown": 575
   },
   "integrity_status_counts": {
-    "unknown": 899
+    "unknown": 901
   },
   "records": [
     {
@@ -64,6 +63,30 @@
         "Journal Article"
       ],
       "topic_tags": [],
+      "study_design": "unknown",
+      "study_design_basis": [],
+      "integrity_status": "unknown",
+      "open_access": null,
+      "synthesis_readiness": "metadata_classified_requires_outcome_extraction",
+      "human_review_status": "not_reviewed"
+    },
+    {
+      "evidence_id": "pmid:41805253",
+      "title": "Tracking e-Cigarette Attitudes and Cessation Trajectories in a Longitudinal Study of Youth and Young Adults.",
+      "year": "2027",
+      "journal": "American journal of health promotion : AJHP",
+      "pmid": "41805253",
+      "pmcid": null,
+      "doi": "10.1177/08901171261431171",
+      "sources": [
+        "pubmed_eutils"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topic_tags": [
+        "youth"
+      ],
       "study_design": "unknown",
       "study_design_basis": [],
       "integrity_status": "unknown",
@@ -224,20 +247,21 @@
       "year": "2027",
       "journal": "Preventive medicine reports",
       "pmid": "43214831",
-      "pmcid": null,
+      "pmcid": "PMC13885138",
       "doi": "10.1016/j.pmedr.2026.103772",
       "sources": [
         "europe_pmc",
         "pubmed_eutils"
       ],
       "publication_types": [
-        "Journal Article"
+        "Journal Article",
+        "research-article"
       ],
       "topic_tags": [],
       "study_design": "unknown",
       "study_design_basis": [],
       "integrity_status": "unknown",
-      "open_access": null,
+      "open_access": true,
       "synthesis_readiness": "metadata_classified_requires_outcome_extraction",
       "human_review_status": "not_reviewed"
     },
@@ -2074,11 +2098,12 @@
       "pmcid": "PMC13887587",
       "doi": "10.1136/tc-2026-060142",
       "sources": [
-        "europe_pmc"
+        "europe_pmc",
+        "pubmed_eutils"
       ],
       "publication_types": [
-        "research-article",
-        "Journal Article"
+        "Journal Article",
+        "research-article"
       ],
       "topic_tags": [
         "youth"
@@ -2086,7 +2111,7 @@
       "study_design": "unknown",
       "study_design_basis": [],
       "integrity_status": "unknown",
-      "open_access": false,
+      "open_access": null,
       "synthesis_readiness": "metadata_classified_requires_outcome_extraction",
       "human_review_status": "not_reviewed"
     },
@@ -2724,29 +2749,6 @@
       "study_design_basis": [],
       "integrity_status": "unknown",
       "open_access": false,
-      "synthesis_readiness": "metadata_classified_requires_outcome_extraction",
-      "human_review_status": "not_reviewed"
-    },
-    {
-      "evidence_id": "pmid:42829767",
-      "title": "The impact of group cognitive behavioral therapy on stress and psychological adjustment among cigarette, e-cigarette, and hookah smokers.",
-      "year": "2026",
-      "journal": "Journal of education and health promotion",
-      "pmid": "42829767",
-      "pmcid": "PMC13633821",
-      "doi": "10.4103/jehp.jehp_1190_25",
-      "sources": [
-        "europe_pmc"
-      ],
-      "publication_types": [
-        "research-article",
-        "Journal Article"
-      ],
-      "topic_tags": [],
-      "study_design": "unknown",
-      "study_design_basis": [],
-      "integrity_status": "unknown",
-      "open_access": true,
       "synthesis_readiness": "metadata_classified_requires_outcome_extraction",
       "human_review_status": "not_reviewed"
     },
@@ -3475,8 +3477,7 @@
       "pmcid": null,
       "doi": "10.1093/ntr/ntag256",
       "sources": [
-        "europe_pmc",
-        "pubmed_eutils"
+        "europe_pmc"
       ],
       "publication_types": [
         "Journal Article"
@@ -3485,7 +3486,7 @@
       "study_design": "unknown",
       "study_design_basis": [],
       "integrity_status": "unknown",
-      "open_access": null,
+      "open_access": false,
       "synthesis_readiness": "metadata_classified_requires_outcome_extraction",
       "human_review_status": "not_reviewed"
     },
@@ -3763,7 +3764,8 @@
       "pmcid": null,
       "doi": "10.1136/tc-2026-060210",
       "sources": [
-        "europe_pmc"
+        "europe_pmc",
+        "pubmed_eutils"
       ],
       "publication_types": [
         "Journal Article"
@@ -3772,7 +3774,7 @@
       "study_design": "unknown",
       "study_design_basis": [],
       "integrity_status": "unknown",
-      "open_access": false,
+      "open_access": null,
       "synthesis_readiness": "metadata_classified_requires_outcome_extraction",
       "human_review_status": "not_reviewed"
     },
@@ -4093,29 +4095,6 @@
       "study_design_basis": [],
       "integrity_status": "unknown",
       "open_access": false,
-      "synthesis_readiness": "metadata_classified_requires_outcome_extraction",
-      "human_review_status": "not_reviewed"
-    },
-    {
-      "evidence_id": "title:1b3bec1df9609de1956b076d",
-      "title": "Reductions to health-related quality of life associated with cigarette use, e-cigarette use, and depression among US adults",
-      "year": "2026",
-      "journal": "Preventive medicine reports",
-      "pmid": null,
-      "pmcid": "PMC13885138",
-      "doi": null,
-      "sources": [
-        "europe_pmc"
-      ],
-      "publication_types": [
-        "research-article",
-        "Journal Article"
-      ],
-      "topic_tags": [],
-      "study_design": "unknown",
-      "study_design_basis": [],
-      "integrity_status": "unknown",
-      "open_access": true,
       "synthesis_readiness": "metadata_classified_requires_outcome_extraction",
       "human_review_status": "not_reviewed"
     },
@@ -4580,7 +4559,8 @@
       "pmcid": null,
       "doi": "10.1136/tc-2025-059746",
       "sources": [
-        "europe_pmc"
+        "europe_pmc",
+        "pubmed_eutils"
       ],
       "publication_types": [
         "Journal Article"
@@ -4591,7 +4571,7 @@
       "study_design": "unknown",
       "study_design_basis": [],
       "integrity_status": "unknown",
-      "open_access": false,
+      "open_access": null,
       "synthesis_readiness": "metadata_classified_requires_outcome_extraction",
       "human_review_status": "not_reviewed"
     },
@@ -4829,6 +4809,30 @@
       "study_design_basis": [],
       "integrity_status": "unknown",
       "open_access": true,
+      "synthesis_readiness": "metadata_classified_requires_outcome_extraction",
+      "human_review_status": "not_reviewed"
+    },
+    {
+      "evidence_id": "doi:10.21203/rs.3.rs-11460455/v1",
+      "title": "Prevalence of Gastroesophageal Reflux Disease and Its Association with Tobacco Use Patterns and Lifestyle Factors Among Yerevan State Medical University Students: A Cross-Sectional Study",
+      "year": "2026",
+      "journal": null,
+      "pmid": null,
+      "pmcid": null,
+      "doi": "10.21203/rs.3.rs-11460455/v1",
+      "sources": [
+        "europe_pmc"
+      ],
+      "publication_types": [
+        "Preprint"
+      ],
+      "topic_tags": [],
+      "study_design": "cross_sectional",
+      "study_design_basis": [
+        "cross-sectional"
+      ],
+      "integrity_status": "unknown",
+      "open_access": false,
       "synthesis_readiness": "metadata_classified_requires_outcome_extraction",
       "human_review_status": "not_reviewed"
     },
@@ -5651,29 +5655,6 @@
       "human_review_status": "not_reviewed"
     },
     {
-      "evidence_id": "pmid:42674869",
-      "title": "Oral nicotine pouch continuity programmes and US college students' intention to use.",
-      "year": "2026",
-      "journal": "Tobacco control",
-      "pmid": "42674869",
-      "pmcid": "PMC13598897",
-      "doi": "10.1136/tc-2026-060300",
-      "sources": [
-        "europe_pmc"
-      ],
-      "publication_types": [
-        "research-article",
-        "Journal Article"
-      ],
-      "topic_tags": [],
-      "study_design": "unknown",
-      "study_design_basis": [],
-      "integrity_status": "unknown",
-      "open_access": false,
-      "synthesis_readiness": "metadata_classified_requires_outcome_extraction",
-      "human_review_status": "not_reviewed"
-    },
-    {
       "evidence_id": "pmid:41885554",
       "title": "Oral health professionals' knowledge and perceptions of vaping oral health effects and cessation resources: a scoping review.",
       "year": "2026",
@@ -5826,6 +5807,7 @@
       "pmcid": null,
       "doi": "10.1111/add.70728",
       "sources": [
+        "europe_pmc",
         "pubmed_eutils"
       ],
       "publication_types": [
@@ -5868,6 +5850,30 @@
       "human_review_status": "not_reviewed"
     },
     {
+      "evidence_id": "pmid:43228458",
+      "title": "Nicotine use in military training: are e-cigarettes really the safer alternative?",
+      "year": "2026",
+      "journal": "BMJ military health",
+      "pmid": "43228458",
+      "pmcid": null,
+      "doi": "10.1136/military-2026-003496",
+      "sources": [
+        "pubmed_eutils"
+      ],
+      "publication_types": [
+        "Editorial"
+      ],
+      "topic_tags": [],
+      "study_design": "commentary_or_editorial",
+      "study_design_basis": [
+        "editorial"
+      ],
+      "integrity_status": "unknown",
+      "open_access": null,
+      "synthesis_readiness": "metadata_classified_requires_outcome_extraction",
+      "human_review_status": "not_reviewed"
+    },
+    {
       "evidence_id": "pmid:42896887",
       "title": "Nicotine salt acid choice influences phenol emissions in a sub-ohm e-cigarette: salicylate versus benzoate.",
       "year": "2026",
@@ -5876,7 +5882,8 @@
       "pmcid": null,
       "doi": "10.1136/tc-2026-060260",
       "sources": [
-        "europe_pmc"
+        "europe_pmc",
+        "pubmed_eutils"
       ],
       "publication_types": [
         "Journal Article"
@@ -5885,7 +5892,7 @@
       "study_design": "unknown",
       "study_design_basis": [],
       "integrity_status": "unknown",
-      "open_access": false,
+      "open_access": null,
       "synthesis_readiness": "metadata_classified_requires_outcome_extraction",
       "human_review_status": "not_reviewed"
     },
@@ -6210,8 +6217,7 @@
       "pmcid": null,
       "doi": "10.1016/s2213-2600(26)00349-8",
       "sources": [
-        "europe_pmc",
-        "pubmed_eutils"
+        "europe_pmc"
       ],
       "publication_types": [
         "Journal Article"
@@ -6222,7 +6228,7 @@
       "study_design": "unknown",
       "study_design_basis": [],
       "integrity_status": "unknown",
-      "open_access": null,
+      "open_access": false,
       "synthesis_readiness": "metadata_classified_requires_outcome_extraction",
       "human_review_status": "not_reviewed"
     },
@@ -6257,12 +6263,11 @@
       "pmcid": "PMC13847783",
       "doi": "10.1016/j.pmedr.2026.103742",
       "sources": [
-        "europe_pmc",
-        "pubmed_eutils"
+        "europe_pmc"
       ],
       "publication_types": [
-        "Journal Article",
-        "research-article"
+        "research-article",
+        "Journal Article"
       ],
       "topic_tags": [
         "youth"
@@ -6443,6 +6448,7 @@
       "pmcid": null,
       "doi": "10.1093/ntr/ntag286",
       "sources": [
+        "europe_pmc",
         "pubmed_eutils"
       ],
       "publication_types": [
@@ -6513,7 +6519,8 @@
       "pmcid": null,
       "doi": "10.1136/tc-2026-060331",
       "sources": [
-        "europe_pmc"
+        "europe_pmc",
+        "pubmed_eutils"
       ],
       "publication_types": [
         "Journal Article"
@@ -6522,7 +6529,7 @@
       "study_design": "unknown",
       "study_design_basis": [],
       "integrity_status": "unknown",
-      "open_access": false,
+      "open_access": null,
       "synthesis_readiness": "metadata_classified_requires_outcome_extraction",
       "human_review_status": "not_reviewed"
     },
@@ -6715,6 +6722,31 @@
       "human_review_status": "not_reviewed"
     },
     {
+      "evidence_id": "pmid:43227012",
+      "title": "Mechanisms of the Link Between Social Media Use and Nicotine Vaping Among Young Adults: Randomized Controlled Trial.",
+      "year": "2026",
+      "journal": "Journal of medical Internet research",
+      "pmid": "43227012",
+      "pmcid": null,
+      "doi": "10.2196/93441",
+      "sources": [
+        "pubmed_eutils"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "topic_tags": [],
+      "study_design": "randomised_controlled_trial",
+      "study_design_basis": [
+        "randomized controlled trial"
+      ],
+      "integrity_status": "unknown",
+      "open_access": null,
+      "synthesis_readiness": "metadata_classified_requires_outcome_extraction",
+      "human_review_status": "not_reviewed"
+    },
+    {
       "evidence_id": "pmid:42985715",
       "title": "Measuring the Awareness Level of the Residents of Wilayat Sinaw in the Sultanate of Oman Regarding the Dangers of Drugs, Psychoactive Substances, and Electronic Cigarettes.",
       "year": "2026",
@@ -6840,8 +6872,7 @@
       "pmcid": null,
       "doi": "10.7812/tpp/25.158",
       "sources": [
-        "europe_pmc",
-        "pubmed_eutils"
+        "europe_pmc"
       ],
       "publication_types": [
         "Journal Article"
@@ -6852,7 +6883,7 @@
         "cross-sectional"
       ],
       "integrity_status": "unknown",
-      "open_access": null,
+      "open_access": false,
       "synthesis_readiness": "metadata_classified_requires_outcome_extraction",
       "human_review_status": "not_reviewed"
     },
@@ -7140,28 +7171,6 @@
       ],
       "publication_types": [
         "research-article",
-        "Journal Article"
-      ],
-      "topic_tags": [],
-      "study_design": "unknown",
-      "study_design_basis": [],
-      "integrity_status": "unknown",
-      "open_access": false,
-      "synthesis_readiness": "metadata_classified_requires_outcome_extraction",
-      "human_review_status": "not_reviewed"
-    },
-    {
-      "evidence_id": "pmid:42673522",
-      "title": "Integrating Use Frequency, Vaping, and Dependence to Characterize Nicotine-Cannabis Co-Use in Young Adults: A Latent Class Analysis.",
-      "year": "2026",
-      "journal": "Nicotine & tobacco research : official journal of the Society for Research on Nicotine and Tobacco",
-      "pmid": "42673522",
-      "pmcid": null,
-      "doi": "10.1093/ntr/ntag194",
-      "sources": [
-        "europe_pmc"
-      ],
-      "publication_types": [
         "Journal Article"
       ],
       "topic_tags": [],
@@ -7480,12 +7489,11 @@
       "pmcid": "PMC13863553",
       "doi": "10.1016/j.pmedr.2026.103748",
       "sources": [
-        "europe_pmc",
-        "pubmed_eutils"
+        "europe_pmc"
       ],
       "publication_types": [
-        "Journal Article",
-        "brief-report"
+        "brief-report",
+        "Journal Article"
       ],
       "topic_tags": [],
       "study_design": "unknown",
@@ -7540,6 +7548,28 @@
       ],
       "integrity_status": "unknown",
       "open_access": false,
+      "synthesis_readiness": "metadata_classified_requires_outcome_extraction",
+      "human_review_status": "not_reviewed"
+    },
+    {
+      "evidence_id": "pmid:42901613",
+      "title": "High-nicotine e-cigarettes and nicotine dependence among United States young and older adults, 2017-2022.",
+      "year": "2026",
+      "journal": "Tobacco control",
+      "pmid": "42901613",
+      "pmcid": null,
+      "doi": "10.1136/tc-2025-060044",
+      "sources": [
+        "pubmed_eutils"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topic_tags": [],
+      "study_design": "unknown",
+      "study_design_basis": [],
+      "integrity_status": "unknown",
+      "open_access": null,
       "synthesis_readiness": "metadata_classified_requires_outcome_extraction",
       "human_review_status": "not_reviewed"
     },
@@ -7740,8 +7770,7 @@
       "pmcid": null,
       "doi": "10.1016/j.ypmed.2026.108736",
       "sources": [
-        "europe_pmc",
-        "pubmed_eutils"
+        "europe_pmc"
       ],
       "publication_types": [
         "Journal Article"
@@ -7750,7 +7779,7 @@
       "study_design": "unknown",
       "study_design_basis": [],
       "integrity_status": "unknown",
-      "open_access": null,
+      "open_access": false,
       "synthesis_readiness": "metadata_classified_requires_outcome_extraction",
       "human_review_status": "not_reviewed"
     },
@@ -8342,7 +8371,28 @@
       "pmcid": null,
       "doi": "10.15288/jsad.26-00418",
       "sources": [
-        "europe_pmc",
+        "europe_pmc"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topic_tags": [],
+      "study_design": "unknown",
+      "study_design_basis": [],
+      "integrity_status": "unknown",
+      "open_access": false,
+      "synthesis_readiness": "metadata_classified_requires_outcome_extraction",
+      "human_review_status": "not_reviewed"
+    },
+    {
+      "evidence_id": "pmid:42946538",
+      "title": "Examining the nature of bot responses to public health consultations: the example of automated submissions to the 2023 UK Tobacco and Vapes Bill.",
+      "year": "2026",
+      "journal": "Tobacco control",
+      "pmid": "42946538",
+      "pmcid": null,
+      "doi": "10.1136/tc-2026-060309",
+      "sources": [
         "pubmed_eutils"
       ],
       "publication_types": [
@@ -8669,6 +8719,7 @@
       "pmcid": null,
       "doi": "10.1021/acs.chemrestox.6c00501",
       "sources": [
+        "europe_pmc",
         "pubmed_eutils"
       ],
       "publication_types": [
@@ -8812,8 +8863,7 @@
       "pmcid": null,
       "doi": "10.1001/jamaophthalmol.2026.5325",
       "sources": [
-        "europe_pmc",
-        "pubmed_eutils"
+        "europe_pmc"
       ],
       "publication_types": [
         "Journal Article"
@@ -8822,7 +8872,7 @@
       "study_design": "unknown",
       "study_design_basis": [],
       "integrity_status": "unknown",
-      "open_access": null,
+      "open_access": false,
       "synthesis_readiness": "metadata_classified_requires_outcome_extraction",
       "human_review_status": "not_reviewed"
     },
@@ -8897,33 +8947,6 @@
       ],
       "integrity_status": "unknown",
       "open_access": false,
-      "synthesis_readiness": "metadata_classified_requires_outcome_extraction",
-      "human_review_status": "not_reviewed"
-    },
-    {
-      "evidence_id": "pmid:42686892",
-      "title": "Effects of E-cigarette and tobacco use on heart rate variability: a case-control study.",
-      "year": "2026",
-      "journal": "Scientific reports",
-      "pmid": "42686892",
-      "pmcid": "PMC13538581",
-      "doi": "10.1038/s41598-026-69362-0",
-      "sources": [
-        "europe_pmc"
-      ],
-      "publication_types": [
-        "research-article",
-        "Journal Article"
-      ],
-      "topic_tags": [
-        "cardiovascular"
-      ],
-      "study_design": "case_control",
-      "study_design_basis": [
-        "case-control"
-      ],
-      "integrity_status": "unknown",
-      "open_access": true,
       "synthesis_readiness": "metadata_classified_requires_outcome_extraction",
       "human_review_status": "not_reviewed"
     },
@@ -9029,8 +9052,7 @@
       "pmcid": null,
       "doi": "10.23736/s2724-6329.26.05304-0",
       "sources": [
-        "europe_pmc",
-        "pubmed_eutils"
+        "europe_pmc"
       ],
       "publication_types": [
         "Journal Article"
@@ -9039,7 +9061,7 @@
       "study_design": "unknown",
       "study_design_basis": [],
       "integrity_status": "unknown",
-      "open_access": null,
+      "open_access": false,
       "synthesis_readiness": "metadata_classified_requires_outcome_extraction",
       "human_review_status": "not_reviewed"
     },
@@ -9233,6 +9255,33 @@
       "study_design_basis": [],
       "integrity_status": "unknown",
       "open_access": false,
+      "synthesis_readiness": "metadata_classified_requires_outcome_extraction",
+      "human_review_status": "not_reviewed"
+    },
+    {
+      "evidence_id": "pmid:43225728",
+      "title": "E-cigarette vapour induces senescence in lung fibroblasts and may contribute to pathology.",
+      "year": "2026",
+      "journal": "ERJ open research",
+      "pmid": "43225728",
+      "pmcid": "PMC13892944",
+      "doi": "10.1183/23120541.00544-2026",
+      "sources": [
+        "europe_pmc",
+        "pubmed_eutils"
+      ],
+      "publication_types": [
+        "Letter"
+      ],
+      "topic_tags": [
+        "respiratory"
+      ],
+      "study_design": "commentary_or_editorial",
+      "study_design_basis": [
+        "letter"
+      ],
+      "integrity_status": "unknown",
+      "open_access": true,
       "synthesis_readiness": "metadata_classified_requires_outcome_extraction",
       "human_review_status": "not_reviewed"
     },
@@ -9443,8 +9492,7 @@
       "pmcid": null,
       "doi": "10.5041/rmmj.10588",
       "sources": [
-        "europe_pmc",
-        "pubmed_eutils"
+        "europe_pmc"
       ],
       "publication_types": [
         "Journal Article"
@@ -9453,7 +9501,7 @@
       "study_design": "unknown",
       "study_design_basis": [],
       "integrity_status": "unknown",
-      "open_access": null,
+      "open_access": false,
       "synthesis_readiness": "metadata_classified_requires_outcome_extraction",
       "human_review_status": "not_reviewed"
     },
@@ -9866,6 +9914,30 @@
       "human_review_status": "not_reviewed"
     },
     {
+      "evidence_id": "pmid:42982584",
+      "title": "Digital design features of 'smart vapes' and nicotine dependence among youth and young adults in the USA.",
+      "year": "2026",
+      "journal": "Tobacco control",
+      "pmid": "42982584",
+      "pmcid": null,
+      "doi": "10.1136/tc-2026-060227",
+      "sources": [
+        "pubmed_eutils"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topic_tags": [
+        "youth"
+      ],
+      "study_design": "unknown",
+      "study_design_basis": [],
+      "integrity_status": "unknown",
+      "open_access": null,
+      "synthesis_readiness": "metadata_classified_requires_outcome_extraction",
+      "human_review_status": "not_reviewed"
+    },
+    {
       "evidence_id": "pmid:42872218",
       "title": "Digital Replant Failure Following Δ&lt;sup&gt;9&lt;/sup&gt;-tetrahydrocannabinol Vaping: A Case Report and Literature Review.",
       "year": "2026",
@@ -9923,8 +9995,7 @@
       "pmcid": null,
       "doi": "10.1093/ntr/ntag254",
       "sources": [
-        "europe_pmc",
-        "pubmed_eutils"
+        "europe_pmc"
       ],
       "publication_types": [
         "Journal Article"
@@ -9933,7 +10004,7 @@
       "study_design": "unknown",
       "study_design_basis": [],
       "integrity_status": "unknown",
-      "open_access": null,
+      "open_access": false,
       "synthesis_readiness": "metadata_classified_requires_outcome_extraction",
       "human_review_status": "not_reviewed"
     },
@@ -10066,8 +10137,7 @@
       "pmcid": null,
       "doi": "10.1177/0310057x261505908",
       "sources": [
-        "europe_pmc",
-        "pubmed_eutils"
+        "europe_pmc"
       ],
       "publication_types": [
         "Journal Article"
@@ -10076,7 +10146,7 @@
       "study_design": "unknown",
       "study_design_basis": [],
       "integrity_status": "unknown",
-      "open_access": null,
+      "open_access": false,
       "synthesis_readiness": "metadata_classified_requires_outcome_extraction",
       "human_review_status": "not_reviewed"
     },
@@ -10179,8 +10249,7 @@
       "pmcid": null,
       "doi": "10.1016/j.healthpol.2026.105853",
       "sources": [
-        "europe_pmc",
-        "pubmed_eutils"
+        "europe_pmc"
       ],
       "publication_types": [
         "Journal Article"
@@ -10189,7 +10258,7 @@
       "study_design": "unknown",
       "study_design_basis": [],
       "integrity_status": "unknown",
-      "open_access": null,
+      "open_access": false,
       "synthesis_readiness": "metadata_classified_requires_outcome_extraction",
       "human_review_status": "not_reviewed"
     },
@@ -11447,18 +11516,17 @@
       "pmcid": null,
       "doi": "10.1002/mc.70215",
       "sources": [
-        "europe_pmc",
-        "pubmed_eutils"
+        "europe_pmc"
       ],
       "publication_types": [
-        "Journal Article",
-        "Review"
+        "Review",
+        "Journal Article"
       ],
       "topic_tags": [],
       "study_design": "unknown",
       "study_design_basis": [],
       "integrity_status": "unknown",
-      "open_access": null,
+      "open_access": false,
       "synthesis_readiness": "metadata_classified_requires_outcome_extraction",
       "human_review_status": "not_reviewed"
     },
@@ -11480,29 +11548,6 @@
       "topic_tags": [
         "cessation"
       ],
-      "study_design": "unknown",
-      "study_design_basis": [],
-      "integrity_status": "unknown",
-      "open_access": true,
-      "synthesis_readiness": "metadata_classified_requires_outcome_extraction",
-      "human_review_status": "not_reviewed"
-    },
-    {
-      "evidence_id": "pmid:42739019",
-      "title": "Behavioral Profiles of Exam Stress: Mapping Student Diet, Sleep, and Substance Use.",
-      "year": "2026",
-      "journal": "Nutrients",
-      "pmid": "42739019",
-      "pmcid": "PMC13567378",
-      "doi": "10.3390/nu18172847",
-      "sources": [
-        "europe_pmc"
-      ],
-      "publication_types": [
-        "research-article",
-        "Journal Article"
-      ],
-      "topic_tags": [],
       "study_design": "unknown",
       "study_design_basis": [],
       "integrity_status": "unknown",
@@ -11946,8 +11991,7 @@
       "pmcid": null,
       "doi": "10.1093/ntr/ntag255",
       "sources": [
-        "europe_pmc",
-        "pubmed_eutils"
+        "europe_pmc"
       ],
       "publication_types": [
         "Journal Article"
@@ -11958,7 +12002,7 @@
       "study_design": "unknown",
       "study_design_basis": [],
       "integrity_status": "unknown",
-      "open_access": null,
+      "open_access": false,
       "synthesis_readiness": "metadata_classified_requires_outcome_extraction",
       "human_review_status": "not_reviewed"
     },
@@ -11994,8 +12038,7 @@
       "pmcid": null,
       "doi": "10.1093/ntr/ntag276",
       "sources": [
-        "europe_pmc",
-        "pubmed_eutils"
+        "europe_pmc"
       ],
       "publication_types": [
         "Journal Article"
@@ -12004,7 +12047,7 @@
       "study_design": "unknown",
       "study_design_basis": [],
       "integrity_status": "unknown",
-      "open_access": null,
+      "open_access": false,
       "synthesis_readiness": "metadata_classified_requires_outcome_extraction",
       "human_review_status": "not_reviewed"
     },
@@ -12109,8 +12152,7 @@
       "pmcid": null,
       "doi": "10.1080/10410236.2026.2772102",
       "sources": [
-        "europe_pmc",
-        "pubmed_eutils"
+        "europe_pmc"
       ],
       "publication_types": [
         "Journal Article"
@@ -12121,7 +12163,7 @@
         "meta-analysis"
       ],
       "integrity_status": "unknown",
-      "open_access": null,
+      "open_access": false,
       "synthesis_readiness": "metadata_classified_requires_outcome_extraction",
       "human_review_status": "not_reviewed"
     },
@@ -12253,7 +12295,8 @@
       "pmcid": null,
       "doi": "10.1136/tc-2025-060036",
       "sources": [
-        "europe_pmc"
+        "europe_pmc",
+        "pubmed_eutils"
       ],
       "publication_types": [
         "Journal Article"
@@ -12264,7 +12307,7 @@
         "cross-sectional"
       ],
       "integrity_status": "unknown",
-      "open_access": false,
+      "open_access": null,
       "synthesis_readiness": "metadata_classified_requires_outcome_extraction",
       "human_review_status": "not_reviewed"
     },
@@ -12892,26 +12935,24 @@
       "human_review_status": "not_reviewed"
     },
     {
-      "evidence_id": "pmid:42995814",
-      "title": "A brain signature of vaping cue-elicited craving.",
+      "evidence_id": "doi:10.64898/2026.10.15.759290",
+      "title": "A brain signature of vaping cue-elicited craving",
       "year": "2026",
-      "journal": "bioRxiv : the preprint server for biology",
-      "pmid": "42995814",
+      "journal": null,
+      "pmid": null,
       "pmcid": null,
       "doi": "10.64898/2026.10.15.759290",
       "sources": [
-        "europe_pmc",
-        "pubmed_eutils"
+        "europe_pmc"
       ],
       "publication_types": [
-        "Journal Article",
         "Preprint"
       ],
       "topic_tags": [],
       "study_design": "unknown",
       "study_design_basis": [],
       "integrity_status": "unknown",
-      "open_access": null,
+      "open_access": false,
       "synthesis_readiness": "metadata_classified_requires_outcome_extraction",
       "human_review_status": "not_reviewed"
     },

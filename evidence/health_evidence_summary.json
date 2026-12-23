@@ -8,29 +8,29 @@
       "crossref": 100
     },
     "input_records": 1200,
-    "canonical_records": 899,
-    "canonical_records_before_quality_gate": 1125,
-    "quarantined_records": 1467,
+    "canonical_records": 901,
+    "canonical_records_before_quality_gate": 1132,
+    "quarantined_records": 1472,
     "quarantine_reason_counts": {
-      "cannabis_vaping_without_nicotine_or_ecig_context": 13,
+      "cannabis_vaping_without_nicotine_or_ecig_context": 14,
       "implausible_future_publication_year": 1,
-      "no_explicit_vaping_ecig_ends_or_nicotine_pouch_anchor": 1246,
-      "not_direct_vaping_nicotine_evidence": 1259,
+      "no_explicit_vaping_ecig_ends_or_nicotine_pouch_anchor": 1250,
+      "not_direct_vaping_nicotine_evidence": 1264,
       "pre_modern_ecigarette_publication_year": 105,
       "retraction_record_not_primary_evidence": 2,
       "secondary_only_title_not_vaping_specific": 100
     },
-    "duplicates_collapsed": 75,
+    "duplicates_collapsed": 68,
     "source_overlap": {
       "clinicaltrials_pubmed_recovery": 1135,
-      "europe_pmc": 924,
-      "europe_pmc+pubmed_eutils": 70,
-      "pubmed_eutils": 29
+      "europe_pmc": 931,
+      "europe_pmc+pubmed_eutils": 62,
+      "pubmed_eutils": 37
     },
     "publication_year_counts": {
       "unknown": 6,
-      "2027": 30,
-      "2026": 511,
+      "2027": 31,
+      "2026": 512,
       "2025": 31,
       "2024": 25,
       "2023": 23,
@@ -50,23 +50,23 @@
       "2006": 1
     },
     "publication_type_counts": {
-      "Journal Article": 812,
-      "research-article": 186,
+      "Journal Article": 810,
+      "research-article": 182,
       "Research Support, Non-U.S. Gov't": 119,
       "Research Support, N.I.H., Extramural": 112,
-      "Randomized Controlled Trial": 102,
+      "Randomized Controlled Trial": 103,
       "Review": 62,
-      "Preprint": 50,
+      "Preprint": 51,
       "review-article": 26,
       "Research Support, U.S. Gov't, P.H.S.": 25,
       "Comparative Study": 23,
       "Clinical Trial Protocol": 23,
       "Systematic Review": 15,
-      "Letter": 13,
+      "Letter": 14,
       "Observational Study": 13,
       "Multicenter Study": 12,
+      "Editorial": 11,
       "Clinical Trial": 11,
-      "Editorial": 10,
       "English Abstract": 8,
       "Abstract": 8,
       "brief-report": 8,
@@ -105,10 +105,10 @@
       "cessation": 170,
       "exposure_biomarkers": 39,
       "indoor_air": 6,
-      "respiratory": 204,
+      "respiratory": 205,
       "secondhand_exposure": 4,
       "ultrafine_particles": 1,
-      "youth": 387
+      "youth": 388
     },
     "topic_policy": "Auditable title/journal keyword tags are navigation aids only and are not evidence-strength or effect classifications.",
     "relevance_policy": "Public evidence-card promotion requires an explicit vaping, e-cigarette, ENDS, e-liquid or nicotine-pouch anchor. Broad smoking/tobacco/health records and cannabis-only vaping records remain auditable in quarantine rather than being discarded.",
@@ -121,69 +121,67 @@
     }
   },
   "evidence_cards": {
-    "card_count": 899,
+    "card_count": 901,
     "study_design_counts": {
       "animal_study": 8,
-      "case_control": 1,
       "case_report": 9,
       "case_series": 2,
-      "commentary_or_editorial": 26,
-      "cross_sectional": 57,
+      "commentary_or_editorial": 28,
+      "cross_sectional": 58,
       "in_vitro": 2,
       "modelling_study": 1,
       "non_randomised_intervention": 17,
       "post_publication_notice": 4,
       "prospective_cohort": 3,
       "qualitative_study": 18,
-      "randomised_controlled_trial": 105,
+      "randomised_controlled_trial": 106,
       "retrospective_cohort": 1,
       "study_protocol": 37,
       "systematic_review_or_meta_analysis": 32,
-      "unknown": 576
+      "unknown": 575
     },
     "integrity_status_counts": {
-      "unknown": 899
+      "unknown": 901
     },
     "extraction_policy": "Metadata classification is automated and provisional. Integrity status remains unknown unless a collected integrity source or explicit bibliographic signal supplies a post-publication state. Effect estimates, comparators, confounding, funding and risk-of-bias fields require source-grounded extraction and review before synthesis."
   },
   "review_readiness": {
     "schema_version": 1,
-    "generated_at": "2026-12-22T08:37:34.246961+00:00",
-    "record_count": 899,
+    "generated_at": "2026-12-23T08:42:45.229997+00:00",
+    "record_count": 901,
     "study_design_counts": {
-      "unknown": 576,
+      "unknown": 575,
       "systematic_review_or_meta_analysis": 32,
-      "cross_sectional": 57,
-      "randomised_controlled_trial": 105,
+      "cross_sectional": 58,
+      "randomised_controlled_trial": 106,
       "animal_study": 8,
-      "commentary_or_editorial": 26,
+      "commentary_or_editorial": 28,
       "study_protocol": 37,
       "in_vitro": 2,
       "qualitative_study": 18,
       "case_report": 9,
       "non_randomised_intervention": 17,
       "modelling_study": 1,
-      "case_control": 1,
       "prospective_cohort": 3,
       "case_series": 2,
       "post_publication_notice": 4,
       "retrospective_cohort": 1
     },
     "integrity_status_counts": {
-      "unknown": 899
+      "unknown": 901
     },
     "human_review_status_counts": {
-      "not_reviewed": 899
+      "not_reviewed": 901
     },
     "synthesis_readiness_counts": {
-      "metadata_classified_requires_outcome_extraction": 899
+      "metadata_classified_requires_outcome_extraction": 901
     },
     "unknown_study_design": {
-      "count": 576,
-      "percent": 64.07
+      "count": 575,
+      "percent": 63.82
     },
     "unknown_integrity_status": {
-      "count": 899,
+      "count": 901,
       "percent": 100.0
     },
     "reviewed_record_count": 0,
@@ -251,21 +249,21 @@
       {
         "id": "respiratory_health",
         "title": "Respiratory health outcomes associated with vaping",
-        "candidate_cards": 85,
+        "candidate_cards": 86,
         "effect_estimate_ready_cards": 0,
         "synthesis_status": "awaiting_structured_outcome_extraction_and_review"
       },
       {
         "id": "cardiovascular_health",
         "title": "Cardiovascular outcomes associated with vaping",
-        "candidate_cards": 43,
+        "candidate_cards": 42,
         "effect_estimate_ready_cards": 0,
         "synthesis_status": "awaiting_structured_outcome_extraction_and_review"
       },
       {
         "id": "youth_use",
         "title": "Vaping among children and young people",
-        "candidate_cards": 172,
+        "candidate_cards": 174,
         "effect_estimate_ready_cards": 0,
         "synthesis_status": "awaiting_structured_outcome_extraction_and_review"
       },
@@ -291,22 +289,22 @@
     "total_matches": 867,
     "status_counts": {
       "ACTIVE_NOT_RECRUITING": 28,
-      "COMPLETED": 515,
+      "COMPLETED": 517,
       "ENROLLING_BY_INVITATION": 15,
-      "NOT_YET_RECRUITING": 59,
-      "RECRUITING": 137,
+      "NOT_YET_RECRUITING": 57,
+      "RECRUITING": 138,
       "SUSPENDED": 1,
       "TERMINATED": 31,
-      "UNKNOWN": 55,
+      "UNKNOWN": 54,
       "WITHDRAWN": 26
     },
     "study_type_counts": {
       "INTERVENTIONAL": 722,
       "OBSERVATIONAL": 145
     },
-    "trials_with_results": 195,
+    "trials_with_results": 196,
     "trials_with_primary_outcomes": 867,
-    "trials_with_result_outcome_measures": 195,
+    "trials_with_result_outcome_measures": 196,
     "publication_pmids_linked": 1245,
     "trials_with_matched_evidence_cards": 176,
     "unique_pmids_matched_to_evidence_cards": 374,
