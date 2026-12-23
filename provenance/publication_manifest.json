@@ -1,11 +1,11 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-23T08:42:45.361003+00:00",
+  "generated_at": "2026-12-23T08:53:47.738798+00:00",
   "publication_contract": "deny-by-default-v2",
   "files": [
     {
       "path": "data/public/research_status.json",
-      "sha256": "ce9c02de56fe2c720272a73e062e0b51f0527bd67b6a436aaf2bf960084d1038",
+      "sha256": "0d58ec1b4877c5cd0ed9a2f2e411276d323af9504111d0400773de67734e4e80",
       "bytes": 2463
     },
     {
@@ -20,8 +20,8 @@
     },
     {
       "path": "evidence/health_evidence_summary.json",
-      "sha256": "5f030c5344e165d4242ab136295b363394b9ce1ca54815d634eb795077cdbf55",
-      "bytes": 15452
+      "sha256": "ca6963c657e7d78a1f66bfa8726282ab35abb4afecc2cfa6ab4a46f5342bab76",
+      "bytes": 15421
     },
     {
       "path": "evidence/ons_prevalence.json",
@@ -40,22 +40,22 @@
     },
     {
       "path": "evidence/youth_prevalence.json",
-      "sha256": "b82157aad0d7e3daedb333d4591042cc8ea858581805de79d38176fc5bb14bc5",
-      "bytes": 859003
+      "sha256": "259ca290439435b0d611987a9a9e5003cacbbde5960dedbd5005bf010f033c3c",
+      "bytes": 899731
     },
     {
       "path": "provenance/release_evidence.json",
-      "sha256": "989db4eac5ff8cf272f48d95b6f551c3bd55fd004c6530dbde10e6256a37ae2f",
+      "sha256": "305e3745024cdc49d8400571c4328130dc696030dc340472c65f8c6e4c83255e",
       "bytes": 8727
     },
     {
       "path": "provenance/source_coverage.json",
-      "sha256": "d2feab5505826cba53f699d51e1d381589e907875a848a1b89d7afa5ea9f89ec",
+      "sha256": "7237237664bdb667e42492ad0b94cd094ee9fac47a819f3485dc4db31f020ac5",
       "bytes": 14969
     },
     {
       "path": "provenance/source_register.json",
-      "sha256": "e7521c21968d96baf69e24588268de8e47b3febc5cc2948554aa8ea44a6942a3",
+      "sha256": "1c4464411567bfa48414fcf647a8cd1aa97f648f3649544c393ef038ef23d363",
       "bytes": 19313
     },
     {

@@ -147,7 +147,7 @@
   },
   "review_readiness": {
     "schema_version": 1,
-    "generated_at": "2026-12-23T08:42:45.229997+00:00",
+    "generated_at": "2026-12-23T08:53:47.623241+00:00",
     "record_count": 901,
     "study_design_counts": {
       "unknown": 575,
@@ -382,7 +382,6 @@
       ],
       "indicators": [
         "Current vape user",
-        "Current vapes users",
         "Ever used vapes",
         "Ex vape user",
         "Never used vapes",
