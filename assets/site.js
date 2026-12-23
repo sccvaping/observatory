@@ -69,6 +69,7 @@
       set('youth-synthesis-candidates', fmt.format(youth.candidate_cards ?? 0));
       set('ohid-youth-records', fmt.format(ohid.record_count ?? 0));
       set('nhs-youth-records', fmt.format(nhs.record_count ?? 0));
+      if (nhs.survey_year) set('nhs-youth-year', String(nhs.survey_year));
 
       set('ons-status', ons.status ? String(ons.status).replaceAll('_', ' ').replace(/^./, c => c.toUpperCase()) : 'Awaiting publication');
       set('ons-latest-year', ons.latest_year ?? '—');
