@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "trial_count_with_publication_references": 294,
+  "trial_count_with_publication_references": 295,
   "trials_with_matched_evidence_cards": 176,
-  "unique_referenced_pmids": 1245,
-  "unique_pmids_matched_to_evidence_cards": 374,
+  "unique_referenced_pmids": 1247,
+  "unique_pmids_matched_to_evidence_cards": 373,
   "unmatched_referenced_pmids": [
     "10093176",
     "10170434",
@@ -502,6 +502,7 @@
     "29469935",
     "29539063",
     "29539746",
+    "29570020",
     "29588052",
     "29630702",
     "29698499",
@@ -702,6 +703,7 @@
     "363748",
     "36384511",
     "36413704",
+    "36504246",
     "3661797",
     "36635621",
     "36650572",
@@ -718,6 +720,7 @@
     "36974605",
     "36976558",
     "37031075",
+    "37067049",
     "37079352",
     "37094566",
     "37142273",
@@ -879,13 +882,13 @@
   ],
   "reference_type_summary": {
     "BACKGROUND": {
-      "unique_pmids": 967,
+      "unique_pmids": 970,
       "matched_pmids": 221,
-      "unmatched_pmids": 746
+      "unmatched_pmids": 749
     },
     "DERIVED": {
-      "unique_pmids": 251,
-      "matched_pmids": 143,
+      "unique_pmids": 250,
+      "matched_pmids": 142,
       "unmatched_pmids": 108
     },
     "RESULT": {
@@ -5601,16 +5604,6 @@
           "pmid": "28860576",
           "reference_type": "BACKGROUND",
           "matched_to_evidence_card": false
-        },
-        {
-          "pmid": "40550628",
-          "reference_type": "DERIVED",
-          "matched_to_evidence_card": true,
-          "evidence_id": "pmid:40550628",
-          "title": "Effects of oral nicotine pouches on cigarette smoking behaviour and tobacco harm exposure: a randomised pilot trial in adults.",
-          "year": "2025",
-          "doi": "10.1136/tc-2024-059094",
-          "integrity_status": "unknown"
         }
       ]
     },
@@ -9065,7 +9058,7 @@
     {
       "nct_id": "NCT05932745",
       "brief_title": "Effects of Novel E-cigarette Constituents on Adults TCORS 3.0",
-      "overall_status": "RECRUITING",
+      "overall_status": "COMPLETED",
       "has_results": false,
       "publication_references": [
         {
@@ -11759,6 +11752,29 @@
         {
           "pmid": "42323577",
           "reference_type": "DERIVED",
+          "matched_to_evidence_card": false
+        }
+      ]
+    },
+    {
+      "nct_id": "NCT07519382",
+      "brief_title": "Comparing the Clinical Success of Two Different CAD/CAM Full Cuspal Coverage Onlays",
+      "overall_status": "ENROLLING_BY_INVITATION",
+      "has_results": false,
+      "publication_references": [
+        {
+          "pmid": "37067049",
+          "reference_type": "BACKGROUND",
+          "matched_to_evidence_card": false
+        },
+        {
+          "pmid": "36504246",
+          "reference_type": "BACKGROUND",
+          "matched_to_evidence_card": false
+        },
+        {
+          "pmid": "29570020",
+          "reference_type": "BACKGROUND",
           "matched_to_evidence_card": false
         }
       ]

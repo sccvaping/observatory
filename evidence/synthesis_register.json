@@ -20,8 +20,8 @@
         "randomised_controlled_trial"
       ],
       "protocol_status": "question_framework_defined",
-      "candidate_cards": 68,
-      "result_bearing_candidate_cards": 61,
+      "candidate_cards": 69,
+      "result_bearing_candidate_cards": 62,
       "excluded_non_result_cards": 7,
       "excluded_non_result_design_counts": {
         "study_protocol": 7
@@ -33,10 +33,10 @@
         "randomised_controlled_trial": 22,
         "study_protocol": 7,
         "systematic_review_or_meta_analysis": 6,
-        "unknown": 27
+        "unknown": 28
       },
       "integrity_status_counts": {
-        "unknown": 68
+        "unknown": 69
       },
       "effect_estimate_ready_cards": 0,
       "synthesis_status": "awaiting_structured_outcome_extraction_and_review",
@@ -70,7 +70,7 @@
       "design_counts": {
         "animal_study": 5,
         "case_report": 2,
-        "commentary_or_editorial": 9,
+        "commentary_or_editorial": 8,
         "cross_sectional": 2,
         "non_randomised_intervention": 2,
         "post_publication_notice": 3,
@@ -78,7 +78,7 @@
         "randomised_controlled_trial": 11,
         "study_protocol": 2,
         "systematic_review_or_meta_analysis": 1,
-        "unknown": 48
+        "unknown": 49
       },
       "integrity_status_counts": {
         "unknown": 86
@@ -105,8 +105,8 @@
       ],
       "preferred_designs": [],
       "protocol_status": "question_framework_defined",
-      "candidate_cards": 42,
-      "result_bearing_candidate_cards": 41,
+      "candidate_cards": 41,
+      "result_bearing_candidate_cards": 40,
       "excluded_non_result_cards": 1,
       "excluded_non_result_design_counts": {
         "study_protocol": 1
@@ -120,10 +120,10 @@
         "retrospective_cohort": 1,
         "study_protocol": 1,
         "systematic_review_or_meta_analysis": 1,
-        "unknown": 30
+        "unknown": 29
       },
       "integrity_status_counts": {
-        "unknown": 42
+        "unknown": 41
       },
       "effect_estimate_ready_cards": 0,
       "synthesis_status": "awaiting_structured_outcome_extraction_and_review",
@@ -148,8 +148,8 @@
       ],
       "preferred_designs": [],
       "protocol_status": "question_framework_defined",
-      "candidate_cards": 174,
-      "result_bearing_candidate_cards": 165,
+      "candidate_cards": 176,
+      "result_bearing_candidate_cards": 167,
       "excluded_non_result_cards": 9,
       "excluded_non_result_design_counts": {
         "post_publication_notice": 1,
@@ -157,18 +157,19 @@
       },
       "design_counts": {
         "case_report": 1,
-        "commentary_or_editorial": 6,
-        "cross_sectional": 19,
+        "commentary_or_editorial": 5,
+        "cross_sectional": 18,
+        "non_randomised_intervention": 1,
         "post_publication_notice": 1,
         "prospective_cohort": 1,
         "qualitative_study": 9,
         "randomised_controlled_trial": 14,
         "study_protocol": 8,
-        "systematic_review_or_meta_analysis": 3,
-        "unknown": 112
+        "systematic_review_or_meta_analysis": 4,
+        "unknown": 114
       },
       "integrity_status_counts": {
-        "unknown": 174
+        "unknown": 176
       },
       "effect_estimate_ready_cards": 0,
       "synthesis_status": "awaiting_structured_outcome_extraction_and_review",
@@ -192,18 +193,19 @@
       ],
       "preferred_designs": [],
       "protocol_status": "question_framework_defined",
-      "candidate_cards": 16,
-      "result_bearing_candidate_cards": 16,
+      "candidate_cards": 19,
+      "result_bearing_candidate_cards": 19,
       "excluded_non_result_cards": 0,
       "excluded_non_result_design_counts": {},
       "design_counts": {
+        "cross_sectional": 1,
         "non_randomised_intervention": 1,
-        "randomised_controlled_trial": 3,
+        "randomised_controlled_trial": 4,
         "systematic_review_or_meta_analysis": 2,
-        "unknown": 10
+        "unknown": 11
       },
       "integrity_status_counts": {
-        "unknown": 16
+        "unknown": 19
       },
       "effect_estimate_ready_cards": 0,
       "synthesis_status": "awaiting_structured_outcome_extraction_and_review",

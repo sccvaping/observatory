@@ -1,11 +1,11 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-23T08:53:47.738798+00:00",
+  "generated_at": "2026-12-28T14:28:57.403844+00:00",
   "publication_contract": "deny-by-default-v2",
   "files": [
     {
       "path": "data/public/research_status.json",
-      "sha256": "0d58ec1b4877c5cd0ed9a2f2e411276d323af9504111d0400773de67734e4e80",
+      "sha256": "14b8eb011e0a8a22aa76d567e94bf0097abe6ecdcb631825dbc1ed65014800bb",
       "bytes": 2463
     },
     {
@@ -15,12 +15,12 @@
     },
     {
       "path": "evidence/evidence_cards.json",
-      "sha256": "986898c5e71036e72b46fb8489a5f35308e6e2e2b68059cbcfecc6ee4c9412ae",
-      "bytes": 741443
+      "sha256": "75a55ba7e6e7a0acfdbe6799bde4d409b411dcc97f71a3007e63df58fb9c8c21",
+      "bytes": 749137
     },
     {
       "path": "evidence/health_evidence_summary.json",
-      "sha256": "ca6963c657e7d78a1f66bfa8726282ab35abb4afecc2cfa6ab4a46f5342bab76",
+      "sha256": "b3db8f13ec074e31acd3eaa3d9e29ab62d81875bd2c9bdaf423f26b7ad7fd928",
       "bytes": 15421
     },
     {
@@ -30,13 +30,13 @@
     },
     {
       "path": "evidence/synthesis_register.json",
-      "sha256": "d3b085feed6ca0b08007f264b69ca1085a97cbad31cd3f24f990511d21353d5f",
-      "bytes": 9142
+      "sha256": "c16d3b08fc41d96bd104dfc9f59a5bce22dcf8687bd7f43b8c4b8cd379a43e2d",
+      "bytes": 9214
     },
     {
       "path": "evidence/trial_publication_links.json",
-      "sha256": "c4a2be78d717d49dccde55ee2062023a0e5e3df1695d90c6a092a1348c24c768",
-      "bytes": 402391
+      "sha256": "a8bb31d67627805c8f92c7778a181c303e0cb46de43fdbaab2b7680ba6b95780",
+      "bytes": 402687
     },
     {
       "path": "evidence/youth_prevalence.json",
@@ -45,17 +45,17 @@
     },
     {
       "path": "provenance/release_evidence.json",
-      "sha256": "305e3745024cdc49d8400571c4328130dc696030dc340472c65f8c6e4c83255e",
+      "sha256": "2a0d4d70368f17dafcad44510567fed1bc3ed1cc4502cb4a93a45cec44f6a4c7",
       "bytes": 8727
     },
     {
       "path": "provenance/source_coverage.json",
-      "sha256": "7237237664bdb667e42492ad0b94cd094ee9fac47a819f3485dc4db31f020ac5",
+      "sha256": "64825f8ffb6124d8396393d636bb4ab2395dce2cdfa659562a3eb34c53368bce",
       "bytes": 14969
     },
     {
       "path": "provenance/source_register.json",
-      "sha256": "1c4464411567bfa48414fcf647a8cd1aa97f648f3649544c393ef038ef23d363",
+      "sha256": "027060d763861233407677146d08684c5162955c072f210d4f13bb1f83cf8a45",
       "bytes": 19313
     },
     {
